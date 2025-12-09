@@ -1,0 +1,181 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identificador de Plantas Medicinales</title>
+    <link rel="stylesheet" href="{% static 'team/css/style_upload_plantas.css' %}">
+
+    <!-- Bootstrap -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">
+            <a href={% url "home" %} class="logo-image">
+                <img src="{% static "team/img/hoja_inicio.png" %}" alt="Inicio" class="logo-image">
+            </a>
+            <h1> Identificador de Plantas Medicinales</h1>
+            <p>Descubre el nombre de cualquier planta medicinal con inteligencia artificial</p>
+        </div>
+
+        <div class="card-container">
+
+            <!-- Estadísticas (del segundo código) -->
+            <div class="stats-box">
+                <p class="mb-1">
+                    Total de identificaciones: <strong>{{ total_identifications }}</strong>
+                </p>
+                <p class="mb-0">
+                    Identificaciones exitosas: <strong>{{ successful_identifications }}</strong>
+                </p>
+            </div>
+
+            <!-- Mensajes Django -->
+            {% if messages %}
+                {% for message in messages %}
+                    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+
+            <!-- Formulario: lógica del segundo código -->
+            <form
+                id="uploadForm"
+                method="post"
+                enctype="multipart/form-data"
+                action="{% url 'upload_plant' %}">
+                {% csrf_token %}
+                
+                <div class="upload-section">
+                    <div class="upload-zone" id="uploadZone" onclick="document.getElementById('imageInput').click()">
+                        <div class="upload-icon">📸</div>
+                        <div class="upload-text">Haz clic o arrastra una imagen aquí</div>
+                        <div class="upload-subtext">Formatos: JPG, PNG, WEBP (máx. 10MB)</div>
+                    </div>
+                    <input type="file"
+                        id="imageInput"
+                        name="image"
+                        accept="image/*"
+                        capture="environment"
+                        required>
+                </div>
+
+                <div class="preview-container" id="previewContainer">
+                    <img id="preview" class="preview-image" alt="Vista previa">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label fw-bold">
+                        🔍 Selecciona la parte de la planta
+                    </label>
+                    <!-- select manual del segundo código -->
+                    <select class="form-select" name="organ">
+                        <option value="auto">Automático</option>
+                        <option value="flower">Flor</option>
+                        <option value="leaf">Hoja</option>
+                        <option value="fruit">Fruto</option>
+                        <option value="bark">Corteza</option>
+                        <option value="habit">Hábito</option>
+                        <option value="other">Otro</option>
+                    </select>
+                    <small class="text-muted d-block mt-2">
+                        Esto ayuda a mejorar la precisión de la identificación
+                    </small>
+                </div>
+
+                <button type="submit" class="btn-identify" id="submitBtn">
+                    <span id="btnText">Identificar Planta</span>
+                    <span id="btnLoading" style="display:none;">
+                        <span class="spinner-border spinner-border-custom" role="status"></span>
+                        Analizando...
+                    </span>
+                </button>
+                
+            </form>
+
+            <div class="powered-by">
+                Identificación powered by <strong>PlantNet API</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Identificando planta...</div>
+            <small style="opacity: 0.8;">Esto puede tomar unos segundos</small>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const imageInput = document.getElementById('imageInput');
+        const preview = document.getElementById('preview');
+        const previewContainer = document.getElementById('previewContainer');
+        const uploadZone = document.getElementById('uploadZone');
+        const uploadForm = document.getElementById('uploadForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const btnLoading = document.getElementById('btnLoading');
+        const loadingOverlay = document.getElementById('loadingOverlay');
+
+        // Preview de imagen al seleccionar
+        imageInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    previewContainer.style.display = 'block';
+                    uploadZone.style.display = 'none';
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Drag and drop
+        uploadZone.addEventListener('dragover', function(e) {
+            e.preventDefault();
+            uploadZone.classList.add('dragover');
+        });
+
+        uploadZone.addEventListener('dragleave', function(e) {
+            e.preventDefault();
+            uploadZone.classList.remove('dragover');
+        });
+
+        uploadZone.addEventListener('drop', function(e) {
+            e.preventDefault();
+            uploadZone.classList.remove('dragover');
+            
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                imageInput.files = files;
+                imageInput.dispatchEvent(new Event('change'));
+            }
+        });
+
+        // Mostrar loading al enviar
+        uploadForm.addEventListener('submit', function(e) {
+            btnText.style.display = 'none';
+            btnLoading.style.display = 'inline';
+            submitBtn.disabled = true;
+            loadingOverlay.style.display = 'flex';
+        });
+
+        // Auto-cerrar alertas después de 5 segundos
+        setTimeout(function() {
+            const alerts = document.querySelectorAll('.alert');
+            alerts.forEach(alert => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            });
+        }, 5000);
+    </script>
+</body>
+</html>

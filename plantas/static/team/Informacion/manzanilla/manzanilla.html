@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manzanilla | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('Manzanilla')">
+                    <span class="button-text">Manzanilla</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Manzanilla</h1>
+                <p class="subtitle">La flor de suaves efectos calmantes</p>
+            </div>
+            
+        </section>
+
+        <div class="content-wrapper">
+            <section id="manzanilla" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Manzanilla</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Matricaria chamomilla</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Manzanilla, camomila, camomila verdadera, manzanilla común</p>
+                    </div>
+                    <div class="description">
+                        <p>La manzanilla es una planta herbácea anual, conocida por sus flores pequeñas y blancas con centro amarillo. Se utiliza tradicionalmente en infusiones para aliviar molestias digestivas, ansiedades leves y promover el sueño.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Manzanilla alemana</strong> - La más usada en infusiones.</li>
+                            <li><strong>Manzanilla roman</strong> - (<em>Perenne, con aroma más dulce.</em>)</li>
+                            <li><strong>Manzanilla egipcia</strong> - (<em>Similar a la romana en usos y sabor.</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados de la Manzanilla</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol o semisombra ligera.</li>
+                            <li><strong>Riego:</strong> Moderado; mantener el suelo ligeramente húmedo pero no encharcado.</li>
+                            <li><strong>Temperatura:</strong> Prefiere entre 15–25 °C; tolera ligeras heladas.</li>
+                            <li><strong>Suelo:</strong> Suelo suelto, bien drenado, neutro a ligeramente ácido (pH 6–7).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Infusión digestiva para aliviar cólicos y gases.</li>
+                                <li>Efecto sedante suave: ayuda a conciliar el sueño.</li>
+                                <li>Propiedades antiinflamatorias y antiespasmódicas.</li>
+                                <li>Uso tópico en compresas para calmar irritaciones de piel y ojos.</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Infusiones calientes o frías.</li>
+                                <li>Aroma en jarabes y jaleas.</li>
+                                <li>Aromatizante ligero en postres y gelatinas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Puede causar alergias en personas sensibles a la familia Asteraceae.</li>
+                            <li>Evitar en caso de embarazo sin supervisión médica.</li>
+                            <li>Consultar al médico si se toman anticoagulantes o sedantes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="manzanilla.js"></script>
+</body>
+</html>

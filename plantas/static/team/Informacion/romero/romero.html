@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romero | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('romero')">
+                    <span class="button-text">Romero</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Romero</h1>
+                <p class="subtitle">El arbusto aromático mediterráneo</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="romero" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Romero</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Rosmarinus officinalis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Romero, rosmario, rosa marina, rosa de mar</p>
+                    </div>
+                    <div class="description">
+                        <p>El romero es un arbusto aromático perenne originario de la región mediterránea, conocido por su aroma característico y sus múltiples propiedades medicinales y culinarias. Sus hojas perennes y flores azuladas lo convierten en una planta tanto ornamental como útil.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Romero Común</strong> - (<em>Rosmarinus officinalis</em>)</li>
+                            <li><strong>Romero Rastrero</strong> - (<em>Rosmarinus officinalis 'Prostratus'</em>)</li>
+                            <li><strong>Romero Erecto</strong> - (<em>Rosmarinus officinalis 'Erectus'</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Romero</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, mínimo 6-8 horas de luz directa</li>
+                            <li><strong>Riego:</strong> Moderado, tolera la sequía una vez establecido</li>
+                            <li><strong>Temperatura:</strong> Entre 15-25°C, resiste hasta -10°C</li>
+                            <li><strong>Suelo:</strong> Bien drenado, calcáreo y algo pobre</li>
+                            <li><strong>Poda:</strong> Regular para mantener la forma y estimular nuevo crecimiento</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Condimento para carnes y pescados</li>
+                                <li>Aromatizante para aceites y vinagres</li>
+                                <li>Infusiones y tés</li>
+                                <li>Marinados y adobos</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Mejora la memoria y concentración</li>
+                                <li>Propiedades antiinflamatorias</li>
+                                <li>Beneficios digestivos</li>
+                                <li>Fortalece el sistema inmunológico</li>
+                                <li>Propiedades antioxidantes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No consumir en grandes cantidades durante el embarazo</li>
+                            <li>Puede interactuar con algunos medicamentos anticoagulantes</li>
+                            <li>Consultar con un profesional de la salud antes de usar medicinalmente</li>
+                            <li>Evitar el uso del aceite esencial puro sobre la piel</li>
+                            <li>No recomendado para personas con epilepsia o presión arterial alta</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="romero.js"></script>
+</body>
+</html>

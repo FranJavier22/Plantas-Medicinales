@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cedrón | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cedron')">
+                    <span class="button-text">Cedrón</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cedrón</h1>
+                <p class="subtitle">La hierba digestiva y relajante</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="cedron" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Cedrón</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Aloysia citriodora</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Cedrón, hierba luisa, verbena de olor, cidrón</p>
+                    </div>
+                    <div class="description">
+                        <p>El cedrón es un arbusto aromático perenne de la familia de las verbenáceas, originario de América del Sur. Conocido por su intenso y agradable aroma a limón, es ampliamente utilizado en la medicina tradicional por sus propiedades digestivas, sedantes y antiespasmódicas. Sus hojas lanceoladas desprenden una fragancia cítrica cuando se frotan.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Cedrón Común</strong> - (<em>Aloysia citriodora</em>) - La variedad medicinal principal</li>
+                            <li><strong>Cedrón de Monte</strong> - (<em>Lippia integrifolia</em>)</li>
+                            <li><strong>Cedrón del País</strong> - (<em>Lippia turbinata</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Cedrón</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Moderado, no tolera encharcamientos</li>
+                            <li><strong>Temperatura:</strong> Templada a cálida, sensible a heladas fuertes</li>
+                            <li><strong>Suelo:</strong> Bien drenado, fértil y con buen contenido orgánico</li>
+                            <li><strong>Poda:</strong> Regular para mantener forma y estimular crecimiento</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Culinarios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Alivia problemas digestivos y cólicos</li>
+                                <li>Propiedades sedantes y relajantes</li>
+                                <li>Antiespasmódico natural</li>
+                                <li>Alivia el insomnio y la ansiedad</li>
+                                <li>Carminativo para reducir gases</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Infusiones digestivas después de comer</li>
+                                <li>Aromatizante de postres y bebidas</li>
+                                <li>Aceites esenciales para aromaterapia</li>
+                                <li>Saborizante natural en repostería</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Evitar durante el embarazo y lactancia</li>
+                            <li>No exceder la dosis recomendada en infusiones</li>
+                            <li>Personas con alergia a plantas de la familia Verbenaceae</li>
+                            <li>Puede interactuar con medicamentos sedantes</li>
+                            <li>Consultar con médico antes de uso prolongado</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="cedron.js"></script>
+</body>
+</html>

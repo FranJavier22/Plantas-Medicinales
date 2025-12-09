@@ -1,0 +1,54 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Detalles de la Planta</title>
+
+        <link rel="stylesheet" href="{% static 'team/css/detail.css' %}">
+    </head>
+    <body>
+        <div class="titulo gradual">
+            <h1>Detalles de la planta</h1>
+        </div>
+
+        <div class="container gradual-retraso">
+
+            <div>
+                <h2 class="nombre_p">{{ plant.plant_name }}</h2>
+                
+                <img src="{{ plant.image.url }}" alt="Imagen de la planta">
+                
+            </div>
+
+            <div class="info">
+                <p>
+                    <strong><span class= "span-1">- Nivel de Confianza: </span></strong>
+                    <span class="span-2">{{ plant.confidence|floatformat:1 }}%</span>
+                </p>
+                <p><strong>Nombre científico: </strong> <span class= "respuesta">{{ plant.scientific_name }}</span></p>
+                <p><strong>Género: </strong> <span class= "respuesta">{{ plant.genus }}</span></p>
+                <p><strong>Familia: </strong> <span class= "respuesta">{{ plant.family }}</span></p>
+                <p><strong>Fecha de subida: </strong > <br><span class= "respuesta"> {{ plant.uploaded_at }}</span></p>
+                <p><strong>Nombres comunes: </strong ></p>
+                {% if plant.common_names %}
+                    {% for name in plant.common_names %}
+                        <span class="tag">{{ name }}</span>
+                    {% endfor %}
+                {% else %}
+                    <p class="unk">No hay nombres comunes disponibles.</p>
+                {% endif %}
+                <br>
+                <div class="botones">
+                <a href="{% url 'upload_plant' %}"><button class= "btt"><span class="color-a">Volver a la lista</span></button></a>
+                <a href="{% url 'home' %}"> <button class= "btt"><span class="color-a">Volver al inicio</span></button></a>
+            </div>
+            </div>
+
+            
+        </div>
+
+
+    </body>
+</html>

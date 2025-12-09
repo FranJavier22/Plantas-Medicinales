@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guajilote | Hierbas Aromáticas</title>
+      <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('guajilote')">
+                    <span class="button-text">Guajilote</span>
+                </button>
+               <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Guajilote</h1>
+                <p class="subtitle">El árbol de los frutos curiosos</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="guajilote" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Guajilote</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Parmentiera edulis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Guajilote, cuachilote, chote, árbol de las salchichas</p>
+                    </div>
+                    <div class="description">
+                        <p>El guajilote es un árbol nativo de Mesoamérica, conocido por sus peculiares frutos alargados que pueden medir hasta 50 cm. Crece en climas tropicales y subtropicales, siendo especialmente popular en el sur de México. Sus frutos y flores tienen diversos usos culinarios y medicinales.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Guajilote común</strong> - variedad más extendida</li>
+                            <li><strong>Parmentiera aculeata</strong> - especie relacionada</li>
+                            <li><strong>Cuachilote de montaña</strong> - adaptado a mayores altitudes</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Guajilote</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sol parcial o sombra ligera</li>
+                            <li><strong>Riego:</strong> Moderado, tolera sequías cortas</li>
+                            <li><strong>Temperatura:</strong> 20-35°C idealmente</li>
+                            <li><strong>Suelo:</strong> Bien drenado y rico en materia orgánica</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Tradicionales y Prácticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Control de niveles de glucosa</li>
+                                <li>Mejora la digestión</li>
+                                <li>Propiedades diuréticas</li>
+                                <li>Fuente de vitamina C</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Prácticos</h3>
+                            <ul>
+                                <li>Frutos encurtidos y guisados</li>
+                                <li>Flores en sopas tradicionales</li>
+                                <li>Madera para artesanías</li>
+                                <li>Sombra en cultivos de café</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Consumir con moderación por su alto contenido de fibra</li>
+                            <li>Evitar semillas en grandes cantidades</li>
+                            <li>Precaución en personas con diabetes bajo tratamiento</li>
+                            <li>Puede causar alergias en personas sensibles</li>
+                            <li>Consultar con médico durante el embarazo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="guajilote.js"></script>
+</body>
+</html>

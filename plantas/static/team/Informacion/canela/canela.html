@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canela | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('canela')">
+                    <span class="button-text">Canela</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Canela</h1>
+                <p class="subtitle">La especia aromática y medicinal</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="canela" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Canela</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Cinnamomum verum</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Canela, canela de Ceilán, casia</p>
+                    </div>
+                    <div class="description">
+                        <p>La canela es una especia aromática obtenida de la corteza interna de árboles del género <em>Cinnamomum</em>. Es apreciada tanto en la cocina como en la medicina tradicional por su sabor dulce y sus propiedades antioxidantes y antiinflamatorias.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Canela de Ceilán</strong> - (<em>Cinnamomum verum</em>)</li>
+                            <li><strong>Canela Cassia</strong> - (<em>Cinnamomum cassia</em>)</li>
+                            <li><strong>Canela Saigón</strong> - (<em>Cinnamomum loureiroi</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Árbol de Canela</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Prefiere luz indirecta brillante; no expuesto al sol intenso</li>
+                            <li><strong>Riego:</strong> Mantener tierra húmeda, sin encharcar</li>
+                            <li><strong>Temperatura:</strong> Clima tropical, ideal 20–30°C; evitar heladas</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica y bien drenado</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Prácticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Regulación de la glucosa en sangre</li>
+                                <li>Propiedades antioxidantes</li>
+                                <li>Mejora de la digestión</li>
+                                <li>Efecto antiinflamatorio</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Prácticos</h3>
+                            <ul>
+                                <li>Especia en repostería y cocina</li>
+                                <li>Aromaterapia</li>
+                                <li>Productos cosméticos</li>
+                                <li>Infusiones y tés</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No exceder 2–4 g diarios de canela</li>
+                            <li>Puede causar irritación gastrointestinal en altas dosis</li>
+                            <li>Evitar en embarazo y lactancia sin supervisión médica</li>
+                            <li>Consultar con profesional ante tratamiento de diabetes</li>
+                            <li>Alérgicos a aceite esencial de canela deben evitar su uso</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="canela.js"></script>
+</body>
+</html>

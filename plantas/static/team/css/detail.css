@@ -1,0 +1,194 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-image: url('../img/fondo-detail.jpeg');
+    background-size: cover;         
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    margin: 0; 
+    padding: 20px;
+
+    /* Ahora el contenido va en columna */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+    /* Centramos horizontalmente, no verticalmente */
+    align-items: center;
+}
+
+.titulo {
+    text-align: center;
+    width: 900px;
+    background-color: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+}
+
+.titulo h1 {
+    color: #0a492f;
+    margin: 0;
+}
+
+.container { 
+    width: 900px; /* Más ancho para que ambos divs quepan sin romper línea */
+    margin: auto; 
+    padding: 0 30px 20px 0; 
+    border-radius: 12px; 
+    background-color: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    justify-content: center; /* Centra horizontalmente los dos bloques */
+    align-items: flex-start; /* Alinea las cajas arriba, así no quedan disparejas */
+    gap: 30px;
+}
+
+.container > div {
+    flex: 1; /* Ambos div ocupan el mismo ancho */
+}
+
+img { 
+    width: 80%; 
+    border-radius: 10px; 
+    display: block;
+    margin: 10px auto;
+}
+
+strong {
+    color: rgb(255, 245, 245);
+}
+
+.color-a {
+    color: white;       
+}
+
+.info { 
+    background-color: #242624   ;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-top: 10%;
+}
+
+.respuesta{
+    color: #ddda27;
+}
+
+.span-1 {
+    font-size: 150%;
+    font-weight: bold;
+}
+
+.span-2 {
+    font-size: 125%;
+    color: #ddda27;
+    font-weight: bold;
+}
+
+.tag { 
+    background: #e9ffe9; 
+    padding: 8px 15px; 
+    border-radius: 6px; 
+    display: inline-block; 
+    margin: 5px 5px 10px 0;
+    font-weight: bold;
+}
+
+.unk{
+    color: #e10909;
+}
+
+a { 
+    text-decoration: none; 
+    color: #000000; 
+}
+
+.nombre_p {
+    font-style: italic;
+    font-size: 2.5rem;
+    color: #0a492f;
+    text-align: center;
+}
+
+/* Botones */
+.botones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btt {
+    padding: 15px 40px;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    background: #333;
+    position: relative;
+    z-index: 0;
+}
+
+/* Fondo base */
+.btt::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #333;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+/* Efecto brillante */
+.btt::before {
+    content: "";
+    background: linear-gradient(
+        45deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #002BFF, #FF00C8, #FF0000
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 0;
+}
+
+@keyframes glowing {
+    0% {background-position: 0 0;}
+    50% {background-position: 400% 0;}
+    100% {background-position: 0 0;}
+}
+
+.btt:hover::before {
+    opacity: 1;
+}
+/* Animación general */
+.gradual {
+    opacity: 0;
+    transform: translateY(20px); /* baja un poco el elemento */
+    animation: aparecer 0.8s ease-out forwards;
+}
+
+/* Animación con delay para el container */
+.gradual-retraso {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: aparecer 1s ease-out forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

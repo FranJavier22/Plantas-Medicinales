@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardo Santo | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cardo santo')">
+                    <span class="button-text">Cardo Santo</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cardo Santo</h1>
+                <p class="subtitle">El protector del hígado</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="cardo-santo" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Cardo Santo</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Silybum marianum</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Cardo santo, cardo mariano, cardo de María, cardo lechal</p>
+                    </div>
+                    <div class="description">
+                        <p>El cardo santo es una planta herbácea anual o bienal de la familia de las asteráceas, originaria de la región mediterránea. Reconocible por sus grandes hojas verdes con venas blancas características y sus flores púrpuras rodeadas de espinas. Es mundialmente conocido por sus propiedades hepatoprotectoras y su capacidad para regenerar el hígado.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Cardo Mariano</strong> - (<em>Silybum marianum</em>) - La variedad medicinal principal</li>
+                            <li><strong>Cardo Bendito</strong> - (<em>Cnicus benedictus</em>) - Otra especie con propiedades medicinales</li>
+                            <li><strong>Cardo Corredor</strong> - (<em>Eryngium campestre</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Cardo Santo</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, necesita mucha luz directa</li>
+                            <li><strong>Riego:</strong> Moderado, resistente a la sequía</li>
+                            <li><strong>Temperatura:</strong> Templada, resistente a condiciones adversas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, se adapta a suelos pobres y secos</li>
+                            <li><strong>Propagación:</strong> Por semillas en primavera u otoño</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Aplicaciones</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Protección y regeneración hepática</li>
+                                <li>Desintoxicante del hígado</li>
+                                <li>Ayuda en casos de hepatitis y cirrosis</li>
+                                <li>Reduce el colesterol</li>
+                                <li>Propiedades antioxidantes</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Aplicaciones</h3>
+                            <ul>
+                                <li>Infusiones con semillas molidas</li>
+                                <li>Cápsulas y extractos estandarizados</li>
+                                <li>Tinturas madre</li>
+                                <li>Decocciones de semillas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Puede causar efecto laxante suave en algunas personas</li>
+                            <li>Personas alérgicas a las asteráceas deben evitarlo</li>
+                            <li>Consultar con médico en casos de obstrucción biliar</li>
+                            <li>Embarazadas y lactantes deben consultar antes de usar</li>
+                            <li>Puede interactuar con algunos medicamentos</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="cardo_santo.js"></script>
+</body>
+</html>

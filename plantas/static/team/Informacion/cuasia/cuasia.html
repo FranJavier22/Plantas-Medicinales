@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuasia | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cuasia')">
+                    <span class="button-text">Cuasia</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cuasia</h1>
+                <p class="subtitle">El amargo digestivo y antiparasitario</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="cuasia" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Cuasia</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Quassia amara</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Cuasia, cuasia amarga, palo de cuasia, quassia, hombre grande</p>
+                    </div>
+                    <div class="description">
+                        <p>La cuasia es un arbusto o pequeño árbol de la familia de las simarubáceas, originario de América tropical. Conocida por su intenso sabor amargo, es una de las plantas más amargas conocidas. Tradicionalmente se ha utilizado en la medicina herbal por sus propiedades digestivas, antiparasitarias y como tónico amargo para estimular el apetito y la función digestiva.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Cuasia Amarga</strong> - (<em>Quassia amara</em>) - La variedad medicinal principal</li>
+                            <li><strong>Cuasia Africana</strong> - (<em>Picrasma excelsa</em>)</li>
+                            <li><strong>Cuasia de Jamaica</strong> - (<em>Picrasma antillana</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Cuasia</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial a pleno sol</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo pero no encharcado</li>
+                            <li><strong>Temperatura:</strong> Tropical, no tolera heladas</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica, bien drenado</li>
+                            <li><strong>Hábitat:</strong> Bosques húmedos tropicales, bajo dosel arbóreo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Prácticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Estimulante del apetito (amargo tónico)</li>
+                                <li>Antiparasitario intestinal natural</li>
+                                <li>Mejora la digestión y alivia la dispepsia</li>
+                                <li>Propiedades febrífugas (reduce la fiebre)</li>
+                                <li>Antimalárico tradicional</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Prácticos</h3>
+                            <ul>
+                                <li>Insecticida natural para el control de plagas</li>
+                                <li>Ingrediente en bebidas amargas y aperitivos</li>
+                                <li>Extractos para la industria farmacéutica</li>
+                                <li>Tinturas y decocciones medicinales</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar durante el embarazo o lactancia</li>
+                            <li>Puede causar irritación gástrica en dosis altas</li>
+                            <li>Evitar uso prolongado sin supervisión médica</li>
+                            <li>Puede interactuar con medicamentos anticoagulantes</li>
+                            <li>Consultar con profesional de la salud antes de usar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="cuasia.js"></script>
+</body>
+</html>

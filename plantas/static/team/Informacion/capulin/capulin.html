@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capulín | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('capulin')">
+                    <span class="button-text">Capulín</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Capulín</h1>
+                <p class="subtitle">El árbol medicinal de frutos nutritivos</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="capulin" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Capulín</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Prunus serotina</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Capulín, cerezo negro, cerezo de Virginia, cerezo silvestre</p>
+                    </div>
+                    <div class="description">
+                        <p>El capulín es un árbol frutal de la familia de las rosáceas, nativo de América del Norte y Central. Conocido por sus pequeños frutos de color púrpura oscuro que crecen en racimos, ha sido utilizado tradicionalmente tanto por sus propiedades medicinales como por sus frutos comestibles ricos en antioxidantes.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Capulín Común</strong> - (<em>Prunus serotina</em>) - La variedad más extendida</li>
+                            <li><strong>Capulín de Monte</strong> - (<em>Prunus virginiana</em>)</li>
+                            <li><strong>Capulín Blanco</strong> - (<em>Prunus capuli</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Capulín</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Moderado, especialmente durante la fructificación</li>
+                            <li><strong>Temperatura:</strong> Templada, resistente a heladas moderadas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, profundo y rico en materia orgánica</li>
+                            <li><strong>Altitud:</strong> Crece desde nivel del mar hasta 3,000 metros</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Alimenticios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Infusiones de corteza para problemas respiratorios</li>
+                                <li>Propiedades astringentes y antiinflamatorias</li>
+                                <li>Alivia síntomas de resfriados y tos</li>
+                                <li>Antioxidante natural por sus frutos ricos en antocianinas</li>
+                                <li>Mejora la digestión</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Alimenticios</h3>
+                            <ul>
+                                <li>Frutos frescos en postres y mermeladas</li>
+                                <li>Jugos y licores artesanales</li>
+                                <li>Conservas y dulces tradicionales</li>
+                                <li>Harina de frutos secos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Las hojas, corteza y semillas contienen compuestos cianogénicos</li>
+                            <li>No consumir las semillas en grandes cantidades</li>
+                            <li>Consultar con médico antes de usar medicinalmente</li>
+                            <li>Evitar consumo excesivo durante el embarazo</li>
+                            <li>Personas con alergia a las rosáceas deben tener precaución</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="capulin.js"></script>
+</body>
+</html>

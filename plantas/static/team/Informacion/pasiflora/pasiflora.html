@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasiflora | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('pasiflora')">
+                    <span class="button-text">Pasiflora</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Pasiflora</h1>
+                <p class="subtitle">La flor de la calma y el sueño reparador</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="pasiflora" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Pasiflora</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Passiflora incarnata</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Pasiflora, flor de la pasión, pasionaria, granadilla, maracuyá silvestre</p>
+                    </div>
+                    <div class="description">
+                        <p>La pasiflora es una planta trepadora perenne de la familia de las passifloráceas, originaria del sureste de Estados Unidos y América Central. Conocida por sus espectaculares flores de compleja estructura y su fruto comestible. En la medicina tradicional se valora por sus propiedades sedantes y ansiolíticas suaves, siendo especialmente efectiva para tratar el insomnio, la ansiedad y el nerviosismo sin causar dependencia.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Pasiflora Medicinal</strong> - (<em>Passiflora incarnata</em>) - La variedad con propiedades calmantes</li>
+                            <li><strong>Maracuyá</strong> - (<em>Passiflora edulis</em>) - Para fruto comestible</li>
+                            <li><strong>Passiflora Caerulea</strong> - Variedad ornamental</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Pasiflora</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo pero no encharcado</li>
+                            <li><strong>Temperatura:</strong> Templada a cálida, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, fértil y rico en materia orgánica</li>
+                            <li><strong>Soporte:</strong> Necesita estructuras para trepar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Terapéuticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Sedante natural para el insomnio</li>
+                                <li>Ansiolítico suave sin crear dependencia</li>
+                                <li>Alivia el estrés y la tensión nerviosa</li>
+                                <li>Relajante muscular natural</li>
+                                <li>Alivia síntomas de la menopausia</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Terapéuticos</h3>
+                            <ul>
+                                <li>Infusiones relajantes antes de dormir</li>
+                                <li>Tinturas y extractos estandarizados</li>
+                                <li>Cápsulas para ansiedad y estrés</li>
+                                <li>Baños relajantes con infusión concentrada</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar durante el embarazo</li>
+                            <li>Puede causar somnolencia, evitar conducir</li>
+                            <li>Puede potenciar efectos de sedantes y ansiolíticos</li>
+                            <li>Consultar con médico antes de cirugías</li>
+                            <li>No usar en niños menores de 12 años</li>
+                            <li>Personas con presión arterial baja deben usarla con precaución</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="pasiflora.js"></script>
+</body>
+</html>

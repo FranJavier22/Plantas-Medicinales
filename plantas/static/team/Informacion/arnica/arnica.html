@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árnica | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('arnica')">
+                    <span class="button-text">Árnica</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Árnica</h1>
+                <p class="subtitle">El antiinflamatorio natural</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="arnica" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Árnica</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Arnica montana</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Árnica, tabaco de montaña, estornudadera, quina de los pobres</p>
+                    </div>
+                    <div class="description">
+                        <p>El árnica es una planta herbácea perenne de la familia de las asteráceas, conocida por sus propiedades antiinflamatorias y analgésicas. Originaria de las regiones montañosas de Europa, ha sido utilizada durante siglos en la medicina tradicional para tratar moretones, esguinces y dolores musculares.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Árnica Montana</strong> - (<em>Arnica montana</em>) - La más medicinal</li>
+                            <li><strong>Árnica Chamissonis</strong> - (<em>Arnica chamissonis</em>)</li>
+                            <li><strong>Árnica Cordifolia</strong> - (<em>Arnica cordifolia</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Árnica</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Moderado, prefiere suelos húmedos pero bien drenados</li>
+                            <li><strong>Temperatura:</strong> Climas fríos y templados, resistente a heladas</li>
+                            <li><strong>Suelo:</strong> Ácido, pobre en nutrientes y bien drenado</li>
+                            <li><strong>Altitud:</strong> Crece mejor entre 500 y 2,500 metros sobre el nivel del mar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Aplicaciones</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Antiinflamatorio para golpes y moretones</li>
+                                <li>Alivia dolores musculares y articulares</li>
+                                <li>Tratamiento de esguinces y torceduras</li>
+                                <li>Propiedades analgésicas</li>
+                                <li>Mejora la circulación sanguínea</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Aplicaciones</h3>
+                            <ul>
+                                <li>Geles y cremas tópicas</li>
+                                <li>Aceites para masajes</li>
+                                <li>Compresas y cataplasmas</li>
+                                <li>Tinturas y extractos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>NO INGERIR - uso exclusivamente externo</li>
+                            <li>No aplicar sobre piel herida o abierta</li>
+                            <li>Puede causar dermatitis de contacto en personas sensibles</li>
+                            <li>Evitar uso prolongado en la misma zona</li>
+                            <li>No usar durante el embarazo o lactancia</li>
+                            <li>Consultar con médico antes de usar en niños</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="arnica.js"></script>
+</body>
+</html>

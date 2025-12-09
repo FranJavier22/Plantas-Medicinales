@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cebolla | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cebolla')">
+                    <span class="button-text">Cebolla</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cebolla</h1>
+                <p class="subtitle">La bulbosa versátil y saludable</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="cebolla" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Cebolla</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Allium cepa</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Cebolla, cebolla común, cebollín (en germinados), ajo silvestre (pariente cercano)</p>
+                    </div>
+                    <div class="description">
+                        <p>La cebolla es una planta bulbosa originaria de Asia Central, cultivada y consumida en todo el mundo. Se caracteriza por su sabor ligeramente picante y aroma intenso. Además de su valor culinario, posee compuestos bioactivos con beneficios para la salud.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Cebolla Amarilla</strong> - Sabor suave y dulce, ideal para cocinar.</li>
+                            <li><strong>Cebolla Roja</strong> - Color vibrante, sabor más intenso y ligeramente picante.</li>
+                            <li><strong>Cebolla Blanca</strong> - Textura crujiente y sabor más fuerte, excelente en crudo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados de la Cebolla</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, al menos 6 horas diarias</li>
+                            <li><strong>Riego:</strong> Moderado, suelo húmedo pero sin encharcar</li>
+                            <li><strong>Temperatura:</strong> Prefiere 13-25°C, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Suelo fértil y bien drenado, pH 6-7</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Base para sofritos y caldos</li>
+                                <li>Ensaladas, salsas y encurtidos</li>
+                                <li>Asadas, fritas o caramelizadas</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Propiedades antioxidantes</li>
+                                <li>Acción antiinflamatoria</li>
+                                <li>Mejora la digestión</li>
+                                <li>Apoya la salud cardiovascular</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Puede causar irritación ocular al cortar</li>
+                            <li>En personas sensibles, puede producir acidez o gases</li>
+                            <li>Posibles alergias en contacto con la piel</li>
+                            <li>Evitar consumo excesivo crudo en estómagos sensibles</li>
+                            <li>Consultar al médico si se toman anticoagulantes</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="cebolla.js"></script>
+</body>
+</html>

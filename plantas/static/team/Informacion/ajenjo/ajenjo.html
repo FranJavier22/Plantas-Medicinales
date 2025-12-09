@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajenjo | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('ajenjo')">
+                    <span class="button-text">Ajenjo</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Ajenjo</h1>
+                <p class="subtitle">La planta amarga de propiedades digestivas</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="ajenjo" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Ajenjo</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Artemisia absinthium</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Ajenjo, artemisa, hierba santa, asensio, ajorizo</p>
+                    </div>
+                    <div class="description">
+                        <p>El ajenjo es una planta herbácea perenne de la familia de las asteráceas, conocida por su marcado sabor amargo y sus propiedades medicinales. Originaria de Europa, Asia y el norte de África, se ha utilizado tradicionalmente para tratar problemas digestivos y como ingrediente en la famosa bebida absenta.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Ajenjo Común</strong> - (<em>Artemisia absinthium</em>)</li>
+                            <li><strong>Ajenjo Marino</strong> - (<em>Artemisia maritima</em>)</li>
+                            <li><strong>Ajenjo Romano</strong> - (<em>Artemisia pontica</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Ajenjo</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, tolera media sombra</li>
+                            <li><strong>Riego:</strong> Moderado, resistente a la sequía</li>
+                            <li><strong>Temperatura:</strong> Resistente al frío, tolera hasta -15°C</li>
+                            <li><strong>Suelo:</strong> Pobre y bien drenado, no requiere suelos fértiles</li>
+                            <li><strong>Propagación:</strong> Por semillas o división de matas en primavera</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Tradicionales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Estimula el apetito y la digestión</li>
+                                <li>Propiedades antiparasitarias</li>
+                                <li>Alivia problemas hepáticos y biliares</li>
+                                <li>Antifúngico y antibacteriano natural</li>
+                                <li>Reduce la fiebre</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Tradicionales</h3>
+                            <ul>
+                                <li>Ingrediente de la absenta y vermut</li>
+                                <li>Repelente natural de insectos</li>
+                                <li>En la aromaterapia</li>
+                                <li>En la medicina tradicional china</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar durante el embarazo o lactancia</li>
+                            <li>Evitar su uso prolongado (máximo 4 semanas)</li>
+                            <li>Puede causar nerviosismo en dosis altas</li>
+                            <li>Contraindicado en úlceras gástricas</li>
+                            <li>La esencia pura puede ser neurotóxica</li>
+                            <li>Consultar con un profesional antes de usar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="ajenjo.js"></script>
+</body>
+</html>

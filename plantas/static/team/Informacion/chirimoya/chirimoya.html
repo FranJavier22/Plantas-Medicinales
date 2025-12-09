@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chirimoya | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('chirimoya')">
+                    <span class="button-text">Chirimoya</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Chirimoya</h1>
+                <p class="subtitle">La fruta del corazón</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="chirimoya" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Chirimoya</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Annona cherimola</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Chirimoya, chirimoyo, anona, custard apple</p>
+                    </div>
+                    <div class="description">
+                        <p>La chirimoya es un árbol frutal de la familia de las annonáceas, originario de los Andes peruanos y ecuatorianos. Conocida como "la fruta del corazón" por su forma y propiedades cardiosaludables, produce una fruta dulce y cremosa con numerosas semillas negras. Tradicionalmente se han utilizado sus hojas, semillas y frutos con fines medicinales.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Chirimoya Fino de Jete</strong> - Variedad española de piel fina</li>
+                            <li><strong>Chirimoya Campas</strong> - De tamaño grande y forma irregular</li>
+                            <li><strong>Chirimoya Bonita</strong> - De piel lisa y sabor muy dulce</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Chirimoyo</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, protegido de vientos fuertes</li>
+                            <li><strong>Riego:</strong> Regular en crecimiento, moderado en madurez</li>
+                            <li><strong>Temperatura:</strong> Subtropical, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, profundo y rico en materia orgánica</li>
+                            <li><strong>Altitud:</strong> Crece mejor entre 1,400 y 2,000 msnm</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Nutricionales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Infusiones de hojas como sedante natural</li>
+                                <li>Propiedades antiparasitarias de las semillas</li>
+                                <li>Fruta rica en potasio para la presión arterial</li>
+                                <li>Antioxidante por su alto contenido en vitamina C</li>
+                                <li>Mejora la digestión por su contenido en fibra</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Nutricionales</h3>
+                            <ul>
+                                <li>Fruta fresca como postre nutritivo</li>
+                                <li>Batidos y jugos naturales</li>
+                                <li>Helados y postres cremosos</li>
+                                <li>Mermeladas y conservas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Las semillas son tóxicas y no deben consumirse</li>
+                            <li>Personas con diabetes deben consumir con moderación</li>
+                            <li>Puede interactuar con medicamentos para la presión arterial</li>
+                            <li>Evitar consumo excesivo por su alto contenido en azúcar</li>
+                            <li>Consultar con médico antes de usar las hojas medicinalmente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="chirimoya.js"></script>
+</body>
+</html>

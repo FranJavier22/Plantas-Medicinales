@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mezquite | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('mezquite')">
+                    <span class="button-text">Mezquite</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Mezquite</h1>
+                <p class="subtitle">El árbol medicinal del desierto</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="mezquite" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Mezquite</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Prosopis spp.</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Mezquite, algarrobo, mesquite, árbol de miel</p>
+                    </div>
+                    <div class="description">
+                        <p>El mezquite es un árbol o arbusto espinoso de la familia de las fabáceas, nativo de las regiones áridas y semiáridas de América. Conocido por su resistencia a la sequía y sus largas raíces que pueden alcanzar grandes profundidades. Tradicionalmente se han utilizado sus vainas, corteza, hojas y resina con fines medicinales, especialmente por sus propiedades astringentes, antiinflamatorias y nutritivas.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Mezquite Dulce</strong> - (<em>Prosopis glandulosa</em>) - Vainas muy dulces</li>
+                            <li><strong>Mezquite Velero</strong> - (<em>Prosopis velutina</em>) - Hojas aterciopeladas</li>
+                            <li><strong>Mezquite Chileno</strong> - (<em>Prosopis chilensis</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Mezquite</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, requiere mucha luz directa</li>
+                            <li><strong>Riego:</strong> Muy bajo, extremadamente resistente a la sequía</li>
+                            <li><strong>Temperatura:</strong> Árida y semiárida, tolera calor extremo</li>
+                            <li><strong>Suelo:</strong> Bien drenado, tolera suelos pobres y salinos</li>
+                            <li><strong>Crecimiento:</strong> Lento a moderado, muy longevo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Alimenticios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Infusión de corteza para problemas digestivos</li>
+                                <li>Gárgaras para inflamación de encías y garganta</li>
+                                <li>Propiedades astringentes y antiinflamatorias</li>
+                                <li>Tratamiento de heridas y quemaduras</li>
+                                <li>Alivia irritaciones oculares (infusión suave)</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Alimenticios</h3>
+                            <ul>
+                                <li>Harina de vainas para panes y atoles</li>
+                                <li>Vainas dulces como alimento nutritivo</li>
+                                <li>Miel de mezquite (néctar de flores)</li>
+                                <li>Resina como endulzante natural</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Las espinas pueden causar heridas graves</li>
+                            <li>Personas alérgicas a legumbres deben tener precaución</li>
+                            <li>No consumir en exceso por su alto contenido en taninos</li>
+                            <li>Consultar con médico antes de uso medicinal</li>
+                            <li>Recolectar solo de zonas no contaminadas</li>
+                            <li>Evitar consumo excesivo durante el embarazo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="mezquite.js"></script>
+</body>
+</html>

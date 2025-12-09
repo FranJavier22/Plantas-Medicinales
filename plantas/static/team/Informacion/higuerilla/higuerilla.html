@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higuerilla | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('higuerilla')">
+                    <span class="button-text">Higuerilla</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Higuerilla</h1>
+                <p class="subtitle">La planta del aceite de ricino</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="higuerilla" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Higuerilla</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Ricinus communis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Higuerilla, ricino, castor, tártago, higuera infernal</p>
+                    </div>
+                    <div class="description">
+                        <p>La higuerilla es un arbusto o pequeño árbol de la familia de las euforbiáceas, originario de África tropical. Conocida por sus grandes hojas palmeadas de color verde-rojizo y sus frutos espinosos que contienen semillas muy tóxicas. Es mundialmente famosa por producir el aceite de ricino, ampliamente utilizado en medicina, industria y cosmética.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Higuerilla Común</strong> - (<em>Ricinus communis</em>) - La variedad medicinal</li>
+                            <li><strong>Higuerilla Roja</strong> - Variedad ornamental de hojas rojizas</li>
+                            <li><strong>Higuerilla Enana</strong> - Variedad de menor tamaño</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Higuerilla</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol para un buen desarrollo</li>
+                            <li><strong>Riego:</strong> Moderado, tolera sequía una vez establecida</li>
+                            <li><strong>Temperatura:</strong> Tropical y subtropical, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, adaptable a diferentes tipos</li>
+                            <li><strong>Crecimiento:</strong> Rápido, puede alcanzar 4 metros en una temporada</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales e Industriales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Aceite de ricino como laxante potente</li>
+                                <li>Estimula el parto en obstetricia tradicional</li>
+                                <li>Antiinflamatorio para uso tópico</li>
+                                <li>Tratamiento de problemas de la piel</li>
+                                <li>Propiedades antimicrobianas</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Industriales</h3>
+                            <ul>
+                                <li>Producción de aceite de ricino</li>
+                                <li>Lubricantes y fluidos hidráulicos</li>
+                                <li>Biodiésel y biocombustibles</li>
+                                <li>Industria cosmética y jabones</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones IMPORTANTES</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>LAS SEMILLAS SON EXTREMADAMENTE TÓXICAS - NO INGERIR</li>
+                            <li>2-4 semillas pueden ser mortales para un adulto</li>
+                            <li>Mantener fuera del alcance de niños y mascotas</li>
+                            <li>No usar durante el embarazo (puede provocar aborto)</li>
+                            <li>Usar solo aceite de ricino purificado y comercial</li>
+                            <li>En caso de ingestión accidental, buscar atención médica inmediata</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="higuerilla.js"></script>
+</body>
+</html>

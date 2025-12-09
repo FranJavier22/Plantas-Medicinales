@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caléndula | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('calendula')">
+                    <span class="button-text">Caléndula</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Caléndula</h1>
+                <p class="subtitle">La flor curativa de la piel</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="calendula" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Caléndula</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Calendula officinalis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Caléndula, maravilla, botón de oro, mercadela, flamenquilla</p>
+                    </div>
+                    <div class="description">
+                        <p>La caléndula es una planta herbácea anual de la familia de las asteráceas, originaria de la región mediterránea. Conocida por sus vibrantes flores naranjas y amarillas, ha sido utilizada durante siglos por sus propiedades curativas para la piel y sus beneficios antiinflamatorios y antisépticos.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Caléndula Officinalis</strong> - La variedad medicinal por excelencia</li>
+                            <li><strong>Caléndula Arvensis</strong> - Caléndula silvestre o de campo</li>
+                            <li><strong>Caléndula Pacific</strong> - Variedad ornamental de flores grandes</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Caléndula</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, tolera media sombra</li>
+                            <li><strong>Riego:</strong> Moderado, resistente a la sequía</li>
+                            <li><strong>Temperatura:</strong> Templada, tolera heladas ligeras</li>
+                            <li><strong>Suelo:</strong> Bien drenado, no es exigente en nutrientes</li>
+                            <li><strong>Floración:</strong> Primavera a otoño, con deadheading florece continuamente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Cosméticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Cicatrizante de heridas y quemaduras</li>
+                                <li>Antiinflamatorio para irritaciones de la piel</li>
+                                <li>Antiséptico natural</li>
+                                <li>Alivia dermatitis y eczemas</li>
+                                <li>Propiedades antifúngicas</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Cosméticos</h3>
+                            <ul>
+                                <li>Crema y ungüentos para la piel</li>
+                                <li>Aceite de caléndula para masajes</li>
+                                <li>Jabones y champús naturales</li>
+                                <li>Tinturas y extractos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Personas alérgicas a las asteráceas pueden presentar reacciones</li>
+                            <li>Evitar uso interno durante el embarazo</li>
+                            <li>No confundir con Tagetes (clavelón africano)</li>
+                            <li>Consultar con médico antes de usar internamente</li>
+                            <li>Hacer prueba de sensibilidad en la piel antes de usar tópicamente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="calendula.js"></script>
+</body>
+</html>

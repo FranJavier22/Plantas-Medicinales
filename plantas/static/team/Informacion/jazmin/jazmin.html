@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jazmín | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('jazmin')">
+                    <span class="button-text">Jazmín</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Jazmín</h1>
+                <p class="subtitle">La flor del relax y la armonía</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="jazmin" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Jazmín</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Jasminum officinale</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Jazmín, jazmín común, jazmín blanco, jazmín de verano</p>
+                    </div>
+                    <div class="description">
+                        <p>El jazmín es una planta trepadora de la familia de las oleáceas, originaria de Asia y el Cáucaso. Conocida mundialmente por su exquisita y embriagadora fragancia, sus flores blancas se utilizan tanto en perfumería como en la medicina tradicional. En la herbolaria se valora por sus propiedades relajantes, antidepresivas y afrodisíacas.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Jazmín Común</strong> - (<em>Jasminum officinale</em>) - Flor blanca y fragante</li>
+                            <li><strong>Jazmín de Arabia</strong> - (<em>Jasminum sambac</em>) - Flor usada para el té</li>
+                            <li><strong>Jazmín Amarillo</strong> - (<em>Jasminum nudiflorum</em>) - Flor invernal</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Jazmín</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo pero no encharcado</li>
+                            <li><strong>Temperatura:</strong> Templada a cálida, sensible a heladas fuertes</li>
+                            <li><strong>Suelo:</strong> Bien drenado, fértil y rico en materia orgánica</li>
+                            <li><strong>Soporte:</strong> Necesita estructuras para trepar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Aromáticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Propiedades relajantes y ansiolíticas</li>
+                                <li>Alivia el estrés y la tensión nerviosa</li>
+                                <li>Antidepresivo natural</li>
+                                <li>Alivia dolores menstruales</li>
+                                <li>Afrodisíaco natural</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Aromáticos</h3>
+                            <ul>
+                                <li>Perfumería y cosmética natural</li>
+                                <li>Aromaterapia y aceites esenciales</li>
+                                <li>Té de jazmín (flores secas)</li>
+                                <li>Decoración y jardinería ornamental</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Algunas personas pueden ser alérgicas al polen</li>
+                            <li>No confundir con el falso jazmín (Gelsemium) que es tóxico</li>
+                            <li>Usar con moderación durante el embarazo</li>
+                            <li>El aceite esencial puro puede causar irritación en piel sensible</li>
+                            <li>Consultar con médico si se toman medicamentos para la ansiedad</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="jazmin.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanda | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('lavanda')">
+                    <span class="button-text">Lavanda</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Lavanda</h1>
+                <p class="subtitle">La flor aromática de la serenidad</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="lavanda" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Lavanda</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Lavandula angustifolia</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Lavanda, espliego, alhucema, lavándula</p>
+                    </div>
+                    <div class="description">
+                        <p>La lavanda es una planta aromática perenne originaria de la región mediterránea, conocida por sus distintivas flores púrpuras y su aroma relajante. Ha sido utilizada durante siglos por sus propiedades medicinales, aromáticas y cosméticas, siendo uno de los ingredientes más apreciados en la aromaterapia y la perfumería.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Lavanda Inglesa</strong> - (<em>Lavandula angustifolia</em>)</li>
+                            <li><strong>Lavanda Francesa</strong> - (<em>Lavandula dentata</em>)</li>
+                            <li><strong>Lavandín</strong> - (<em>Lavandula x intermedia</em>)</li>
+                            <li><strong>Lavanda Española</strong> - (<em>Lavandula stoechas</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados de la Lavanda</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, mínimo 6 horas de luz directa diaria</li>
+                            <li><strong>Riego:</strong> Moderado, resistente a la sequía una vez establecida</li>
+                            <li><strong>Temperatura:</strong> Entre 15-30°C, tolera heladas suaves</li>
+                            <li><strong>Suelo:</strong> Bien drenado, calcáreo y algo pobre</li>
+                            <li><strong>Poda:</strong> Anual después de la floración</li>
+                            <li><strong>Espaciado:</strong> 30-45 cm entre plantas</li>
+                            <li><strong>Humedad:</strong> Prefiere ambiente seco, evitar exceso de humedad</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos y Beneficios</h2>
+                    <div class="uses-content">
+                        <div class="aromatherapy">
+                            <h3>Usos Aromáticos</h3>
+                            <ul>
+                                <li>Aceite esencial para aromaterapia</li>
+                                <li>Saquitos aromáticos para armarios</li>
+                                <li>Ambientadores naturales</li>
+                                <li>Perfumería natural</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Reduce el estrés y la ansiedad</li>
+                                <li>Mejora la calidad del sueño</li>
+                                <li>Propiedades antisépticas</li>
+                                <li>Alivia dolores de cabeza</li>
+                                <li>Beneficios antiinflamatorios</li>
+                            </ul>
+                        </div>
+                        <div class="cosmetic">
+                            <h3>Usos Cosméticos</h3>
+                            <ul>
+                                <li>Jabones y cremas naturales</li>
+                                <li>Productos para el cuidado del cabello</li>
+                                <li>Mascarillas faciales</li>
+                                <li>Sales de baño</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar el aceite esencial puro directamente sobre la piel</li>
+                            <li>Consultar con un profesional durante el embarazo o lactancia</li>
+                            <li>Puede interactuar con algunos medicamentos sedantes</li>
+                            <li>Realizar prueba de alergia antes de usar en la piel</li>
+                            <li>Mantener el aceite esencial fuera del alcance de niños y mascotas</li>
+                            <li>Evitar el uso excesivo en personas con presión arterial baja</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="lavanda.js"></script>
+</body>
+</html>

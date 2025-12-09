@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tepezcohuite | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('tepezcohuite')">
+                    <span class="button-text">Tepezcohuite</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Tepezcohuite</h1>
+                <p class="subtitle">El árbol milagroso de la piel</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="tepezcohuite" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Tepezcohuite</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Mimosa tenuiflora</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Tepezcohuite, tepescohuite, árbol de la piel, jurema, cabrero</p>
+                    </div>
+                    <div class="description">
+                        <p>El tepezcohuite es un árbol espinoso de la familia de las fabáceas, originario de México y Centroamérica. Conocido como "árbol de la piel" por sus extraordinarias propiedades regenerativas y cicatrizantes. Su corteza, rica en taninos, alcaloides y flavonoides, ha sido utilizada durante siglos por pueblos indígenas para tratar quemaduras, heridas y problemas dermatológicos. Es especialmente famoso por su uso después del terremoto de 1985 en México City para tratar a las víctimas con quemaduras graves.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Tepezcohuite Mexicano</strong> - (<em>Mimosa tenuiflora</em>) - La variedad medicinal principal</li>
+                            <li><strong>Tepezcohuite Brasileño</strong> - (<em>Mimosa hostilis</em>) - Usado en rituales</li>
+                            <li><strong>Tepezcohuite de Montaña</strong> - Variedad de zonas altas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Tepezcohuite</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol para un buen desarrollo</li>
+                            <li><strong>Riego:</strong> Bajo, muy resistente a la sequía</li>
+                            <li><strong>Temperatura:</strong> Tropical y subtropical, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, se adapta a suelos pobres</li>
+                            <li><strong>Crecimiento:</strong> Rápido, puede alcanzar 8 metros de altura</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Cosméticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Regenerador de piel para quemaduras graves</li>
+                                <li>Cicatrizante potente para heridas y úlceras</li>
+                                <li>Tratamiento de psoriasis, dermatitis y acné</li>
+                                <li>Propiedades analgésicas y antiinflamatorias</li>
+                                <li>Antimicrobiano natural</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Cosméticos</h3>
+                            <ul>
+                                <li>Crema y pomadas para regeneración cutánea</li>
+                                <li>Polvo de corteza para mascarillas faciales</li>
+                                <li>Shampoo para caída del cabello</li>
+                                <li>Jabones para problemas de piel</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No ingerir la corteza cruda - puede ser tóxica</li>
+                            <li>Consultar con médico antes de usar en heridas profundas</li>
+                            <li>Hacer prueba de sensibilidad en la piel antes de usar</li>
+                            <li>Personas alérgicas a plantas de la familia Fabaceae</li>
+                            <li>No usar durante el embarazo sin supervisión médica</li>
+                            <li>Usar solo preparaciones adecuadamente procesadas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="tepezcohuite.js"></script>
+</body>
+</html>

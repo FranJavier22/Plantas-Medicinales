@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jícama | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('jicama')">
+                    <span class="button-text">Jícama</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Jícama</h1>
+                <p class="subtitle">El tubérculo refrescante y digestivo</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="jicama" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Jícama</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Pachyrhizus erosus</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Jícama, nabo mexicano, pelenga, yacón, frijol ñame</p>
+                    </div>
+                    <div class="description">
+                        <p>La jícama es una planta leguminosa trepadora originaria de México y Centroamérica, conocida por su tubérculo comestible de piel marrón y pulpa blanca, crujiente y jugosa. Aunque el tubérculo es nutritivo y medicinal, es importante destacar que otras partes de la planta, especialmente las semillas y vainas, contienen rotenona y son tóxicas. El tubérculo es rico en inulina, un prebiótico natural beneficioso para la salud digestiva.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Jícama de Agua</strong> - Tubérculo jugoso y dulce</li>
+                            <li><strong>Jícama de Leche</strong> - Tubérculo más fibroso</li>
+                            <li><strong>Jícama China</strong> - Variedad de menor tamaño</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Jícama</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol para buen desarrollo del tubérculo</li>
+                            <li><strong>Riego:</strong> Regular, especialmente durante formación del tubérculo</li>
+                            <li><strong>Temperatura:</strong> Cálida, no tolera heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, suelto y profundo para tubérculos</li>
+                            <li><strong>Época de siembra:</strong> Primavera después de las últimas heladas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Alimenticios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Rica en inulina, prebiótico para la flora intestinal</li>
+                                <li>Baja en calorías, ideal para dietas</li>
+                                <li>Mejora la digestión y previene el estreñimiento</li>
+                                <li>Regula los niveles de azúcar en sangre</li>
+                                <li>Fuente de vitamina C y antioxidantes</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Alimenticios</h3>
+                            <ul>
+                                <li>Cruda en ensaladas y snacks</li>
+                                <li>Cocida en guisos y sopas</li>
+                                <li>Jugos y batidos refrescantes</li>
+                                <li>Postres y dulces bajos en calorías</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones IMPORTANTES</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>SOLO EL TUBÉRCULO ES COMESTIBLE</li>
+                            <li>Las semillas, vainas y hojas SON TÓXICAS - NO CONSUMIR</li>
+                            <li>Contienen rotenona, un insecticida natural peligroso</li>
+                            <li>Mantener fuera del alcance de niños y mascotas</li>
+                            <li>Personas alérgicas a legumbres deben tener precaución</li>
+                            <li>Consultar con médico en casos de enfermedades renales</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="jicama.js"></script>
+</body>
+</html>

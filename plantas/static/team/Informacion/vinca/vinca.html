@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinca | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('vinca')">
+                    <span class="button-text">Vinca</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Vinca</h1>
+                <p class="subtitle">La planta de la memoria y circulación</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="vinca" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Vinca</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Vinca minor</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Vinca, hierba doncella, pervinca, violeta de las brujas</p>
+                    </div>
+                    <div class="description">
+                        <p>La vinca es una planta herbácea perenne de la familia de las apocináceas, originaria de Europa. Conocida por sus atractivas flores azules o púrpuras y su capacidad para formar densas alfombras vegetales. En la medicina tradicional se ha utilizado por sus propiedades para mejorar la circulación cerebral y la memoria, aunque debe usarse con precaución debido a su contenido en alcaloides. También es ampliamente cultivada como planta ornamental en jardines.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Vinca Minor</strong> - (<em>Vinca minor</em>) - La variedad medicinal principal</li>
+                            <li><strong>Vinca Major</strong> - (<em>Vinca major</em>) - Hojas y flores más grandes</li>
+                            <li><strong>Vinca de Madagascar</strong> - (<em>Catharanthus roseus</em>) - Usada en quimioterapia</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Vinca</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial a pleno sol</li>
+                            <li><strong>Riego:</strong> Moderado, tolera periodos de sequía</li>
+                            <li><strong>Temperatura:</strong> Templada, resistente a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, se adapta a diferentes tipos</li>
+                            <li><strong>Crecimiento:</strong> Rápido, puede ser invasiva en jardines</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Ornamentales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Mejora la circulación cerebral y memoria</li>
+                                <li>Vasodilatador periférico</li>
+                                <li>Antihipertensivo natural</li>
+                                <li>Propiedades astringentes y antihemorrágicas</li>
+                                <li>Antidiabético (en investigación)</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Ornamentales</h3>
+                            <ul>
+                                <li>Cubresuelos en jardines sombreados</li>
+                                <li>Plantas colgantes en macetas</li>
+                                <li>Control de erosión en taludes</li>
+                                <li>Jardinería de bajo mantenimiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones IMPORTANTES</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>TODAS LAS PARTES SON TÓXICAS si se ingieren</li>
+                            <li>Puede causar disminución de la presión arterial</li>
+                            <li>No usar durante el embarazo o lactancia</li>
+                            <li>Puede interactuar con medicamentos para la presión</li>
+                            <li>Consultar siempre con un profesional de la salud</li>
+                            <li>Mantener fuera del alcance de niños y mascotas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="vinca.js"></script>
+</body>
+</html>

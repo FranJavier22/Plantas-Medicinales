@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orégano | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('oregano')">
+                    <span class="button-text">Orégano</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Orégano</h1>
+                <p class="subtitle">El antibiótico natural y digestivo</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="oregano" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Orégano</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Origanum vulgare</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Orégano, orenga, mejorana silvestre</p>
+                    </div>
+                    <div class="description">
+                        <p>El orégano es una planta herbácea perenne de la familia de las lamiáceas, originaria de la región mediterránea. Conocido por su intenso aroma y sabor, es ampliamente utilizado en la cocina y la medicina tradicional. Sus hojas contienen aceites esenciales como el timol y carvacrol, que le confieren potentes propiedades antibacterianas, antioxidantes y antiinflamatorias.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Orégano Griego</strong> - (<em>Origanum vulgare hirtum</em>) - El más aromático</li>
+                            <li><strong>Orégano Mexicano</strong> - (<em>Lippia graveolens</em>) - Sabor más intenso</li>
+                            <li><strong>Orégano Italiano</strong> - (<em>Origanum x majoricum</em>) - Sabor suave</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Orégano</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol para máximo aroma</li>
+                            <li><strong>Riego:</strong> Moderado, tolera la sequía</li>
+                            <li><strong>Temperatura:</strong> Templada, resistente a heladas ligeras</li>
+                            <li><strong>Suelo:</strong> Bien drenado, prefiere suelos calcáreos</li>
+                            <li><strong>Poda:</strong> Regular para estimular crecimiento</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Culinarios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Potente antibacteriano y antifúngico</li>
+                                <li>Alivia problemas respiratorios y tos</li>
+                                <li>Mejora la digestión y reduce gases</li>
+                                <li>Antiinflamatorio natural</li>
+                                <li>Rico en antioxidantes</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Condimento en pizzas y pastas</li>
+                                <li>Adobo para carnes y pescados</li>
+                                <li>Aceites y vinagres aromatizados</li>
+                                <li>Infusiones digestivas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Evitar durante el embarazo en dosis medicinales</li>
+                            <li>Puede causar irritación en piel sensible</li>
+                            <li>Personas alérgicas a plantas de la familia Lamiaceae</li>
+                            <li>Puede interactuar con medicamentos anticoagulantes</li>
+                            <li>No usar aceite esencial puro internamente</li>
+                            <li>Consultar con médico antes de uso medicinal prolongado</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="oregano.js"></script>
+</body>
+</html>

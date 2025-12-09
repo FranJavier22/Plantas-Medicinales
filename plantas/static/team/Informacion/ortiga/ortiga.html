@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortiga | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('ortiga')">
+                    <span class="button-text">Ortiga</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Ortiga</h1>
+                <p class="subtitle">La planta depurativa y remineralizante</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="ortiga" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Ortiga</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Urtica dioica</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Ortiga, ortiga mayor, chichicaste, pringamosa</p>
+                    </div>
+                    <div class="description">
+                        <p>La ortiga es una planta herbácea perenne de la familia de las urticáceas, distribuida por todo el mundo. Conocida por sus pelos urticantes que liberan una sustancia que causa picazón al contacto con la piel. A pesar de esta característica defensiva, es una de las plantas medicinales más valiosas, rica en minerales, vitaminas y clorofila, utilizada tradicionalmente como depurativo y para tratar problemas articulares.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Ortiga Mayor</strong> - (<em>Urtica dioica</em>) - La variedad medicinal principal</li>
+                            <li><strong>Ortiga Menor</strong> - (<em>Urtica urens</em>) - De menor tamaño</li>
+                            <li><strong>Ortiga Blanca</strong> - (<em>Lamium album</em>) - No urticante</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo de la Ortiga</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial a pleno sol</li>
+                            <li><strong>Riego:</strong> Regular, prefiere suelos húmedos</li>
+                            <li><strong>Temperatura:</strong> Templada, muy resistente</li>
+                            <li><strong>Suelo:</strong> Rico en nitrógeno y materia orgánica</li>
+                            <li><strong>Crecimiento:</strong> Rápido, puede ser invasiva</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Nutricionales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Depurativo sanguíneo y renal</li>
+                                <li>Alivia síntomas de artritis y reumatismo</li>
+                                <li>Remineralizante natural (rica en hierro, calcio)</li>
+                                <li>Antianémica por su alto contenido en hierro</li>
+                                <li>Diurético y antialérgico</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Nutricionales</h3>
+                            <ul>
+                                <li>Verduras cocidas (pierde toxicidad al cocinarse)</li>
+                                <li>Infusiones y tés medicinales</li>
+                                <li>Jugos verdes depurativos</li>
+                                <li>Harina de ortiga para sopas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Usar guantes para recolectar (pelos urticantes)</li>
+                            <li>No consumir cruda - solo cocida o seca</li>
+                            <li>Personas con problemas renales deben consultar médico</li>
+                            <li>Puede interactuar con medicamentos para la diabetes</li>
+                            <li>Evitar durante el embarazo</li>
+                            <li>Consultar con médico antes de uso prolongado</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="ortiga.js"></script>
+</body>
+</html>

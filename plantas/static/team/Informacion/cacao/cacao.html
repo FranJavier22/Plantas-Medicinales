@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cacao | Plantas Medicinales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cacao')">
+                    <span class="button-text">Cacao</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Cacao</h1>
+                <p class="subtitle">El fruto del árbol milenario</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="cacao" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Cacao</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Theobroma cacao</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Cacao, cocoa, árbol del chocolate</p>
+                    </div>
+                    <div class="description">
+                        <p>El cacao es una planta tropical perenne nativa de América, apreciada por sus semillas, de las cuales se obtiene el chocolate y otros productos derivados. Crece en selvas húmedas con sombra ligera y requiere climas cálidos y húmedos para su desarrollo.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Forastero</strong> - variedad más extendida por su vigor y rendimiento</li>
+                            <li><strong>Criollo</strong> - apreciado por su alta calidad aromática</li>
+                            <li><strong>Trinitario</strong> - híbrido de Forastero y Criollo, combina rendimiento y sabor</li>
+                        </ul>
+                    </div>
+                   
+</button>
+
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Cacao</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial, evita la luz solar directa intensa</li>
+                            <li><strong>Riego:</strong> Constante y abundante; mantiene el suelo húmedo pero no encharcado</li>
+                            <li><strong>Temperatura:</strong> Entre 18-32°C, no tolera heladas ni temperaturas bajas</li>
+                            <li><strong>Suelo:</strong> Fértil, profundo, bien drenado y con buen contenido orgánico</li>
+                            <li><strong>Poda:</strong> Eliminación de ramas enfermas o en exceso para favorecer la aireación</li>
+                            <li><strong>Fertilización:</strong> Aplicar materia orgánica y fertilizantes balanceados cada 3-4 meses</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Chocolate en tabletas, bombones y barras</li>
+                                <li>Polvo de cacao para repostería y bebidas</li>
+                                <li>Manteca de cacao empleada en confitería y pastelería</li>
+                                <li>Bebidas tradicionales como el chocolate caliente</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Rico en antioxidantes, ayuda a combatir el estrés oxidativo</li>
+                                <li>Mejora la circulación sanguínea y la salud cardiovascular</li>
+                                <li>Estimula la liberación de endorfinas, mejora el estado de ánimo</li>
+                                <li>Contiene minerales como magnesio, hierro y potasio</li>
+                                <li>Propiedades antiinflamatorias y puede apoyar la función cognitiva</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>El consumo excesivo puede causar nerviosismo o insomnio por su contenido de teobromina</li>
+                            <li>Puede provocar reacciones alérgicas en personas sensibles</li>
+                            <li>No recomendado en dietas bajas en calorías por su aporte calórico</li>
+                            <li>Algunas preparaciones pueden contener azúcares y grasas añadidas</li>
+                            <li>Consultar con un profesional de salud si se padece hipertensión o problemas cardíacos</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="cacao.js"></script>
+</body>
+</html>

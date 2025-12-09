@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mate | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('mate')">
+                    <span class="button-text">Mate</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Mate</h1>
+                <p class="subtitle">La bebida energizante y medicinal</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="mate" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Mate</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Ilex paraguariensis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Mate, yerba mate, hierba mate, congonha</p>
+                    </div>
+                    <div class="description">
+                        <p>El mate es un árbol de la familia de las aquifoliáceas, originario de la región subtropical de América del Sur. Sus hojas secas y molidas se utilizan para preparar la infusión conocida como mate, una bebida tradicional con propiedades estimulantes y medicinales. Rica en antioxidantes, vitaminas y minerales, ha sido consumida por pueblos indígenas durante siglos y es parte fundamental de la cultura de países como Argentina, Uruguay, Paraguay y sur de Brasil.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Mate Verde</strong> - Sin estacionamiento, sabor más intenso</li>
+                            <li><strong>Mate Barbacuá</strong> - Secado lento con humo, sabor ahumado</li>
+                            <li><strong>Mate Compuesto</strong> - Mezclado con otras hierbas medicinales</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Mate</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial a pleno sol</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo</li>
+                            <li><strong>Temperatura:</strong> Subtropical, no tolera heladas</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica, bien drenado</li>
+                            <li><strong>Cosecha:</strong> A partir del tercer o cuarto año</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Tradicionales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Estimulante natural sin nerviosismo</li>
+                                <li>Rico en antioxidantes que combaten el envejecimiento</li>
+                                <li>Mejora la concentración y el enfoque mental</li>
+                                <li>Propiedades diuréticas y digestivas</li>
+                                <li>Fortalece el sistema inmunológico</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Tradicionales</h3>
+                            <ul>
+                                <li>Infusión en calabaza con bombilla</li>
+                                <li>Tereré (mate frío) en climas cálidos</li>
+                                <li>Cocimiento para uso medicinal</li>
+                                <li>Mate cocido (en saquitos como té)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Contiene cafeína, limitar consumo en la tarde/noche</li>
+                            <li>Personas con hipertensión deben consumir con moderación</li>
+                            <li>Puede interferir con la absorción de hierro</li>
+                            <li>Evitar en casos de úlceras gástricas severas</li>
+                            <li>No recomendado para niños pequeños</li>
+                            <li>Consultar con médico durante el embarazo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="mate.js"></script>
+</body>
+</html>

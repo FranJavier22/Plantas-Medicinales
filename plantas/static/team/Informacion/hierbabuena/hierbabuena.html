@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hierbabuena | Plantas Medicinales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cacao')">
+                    <span class="button-text">Hierbabuena</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hierbabuena</h1>
+                <p class="subtitle">La aromática refrescante</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="hierbabuena" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Hierbabuena</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Mentha spicata</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Menta verde, yerbabuena, mastranzo</p>
+                    </div>
+                    <div class="description">
+                        <p>La hierbabuena es una planta aromática perenne de la familia de las mentas, ampliamente utilizada en gastronomía y medicina natural. Sus hojas lanceoladas de color verde intenso desprenden un característico aroma refrescante al frotarlas.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Mentha spicata</strong> - variedad más común</li>
+                            <li><strong>Mentha viridis</strong> - similar pero con mayor intensidad aromática</li>
+                            <li><strong>Mentha crispa</strong> - hojas rizadas y sabor más suave</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados de la Hierbabuena</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sol parcial o sombra ligera</li>
+                            <li><strong>Riego:</strong> Moderado pero constante, mantener suelo húmedo</li>
+                            <li><strong>Temperatura:</strong> Ideal 15-25°C, tolera hasta -5°C</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica y bien drenado</li>
+                            <li><strong>Poda:</strong> Cortar tallos florales para estimular crecimiento</li>
+                            <li><strong>Propagación:</strong> Por esquejes o división de matas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Infusiones y tés digestivos</li>
+                                <li>Cócteles como el mojito</li>
+                                <li>Salsas y aderezos para carnes</li>
+                                <li>Postres y repostería</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Alivia problemas digestivos y gases</li>
+                                <li>Propiedades antisépticas y antiinflamatorias</li>
+                                <li>Alivia dolores de cabeza y musculares</li>
+                                <li>Descongestionante nasal natural</li>
+                                <li>Mejora la salud bucal</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Evitar en niños menores de 5 años</li>
+                            <li>No recomendado durante el embarazo en grandes cantidades</li>
+                            <li>Puede interferir con medicamentos para la acidez</li>
+                            <li>El uso excesivo puede causar irritación gástrica</li>
+                            <li>Consultar con médico en caso de enfermedades hepáticas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="hiebabuena.js"></script>
+</body>
+</html>

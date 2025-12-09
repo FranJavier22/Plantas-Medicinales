@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajo | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('ajo')">
+                    <span class="button-text">Ajo</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Ajo</h1>
+                <p class="subtitle">El antibiótico natural</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="ajo" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Ajo</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Allium sativum</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Ajo, ajo común, ajo doméstico</p>
+                    </div>
+                    <div class="description">
+                        <p>El ajo es una planta bulbosa de la familia de las liliáceas, conocida por su fuerte olor y sabor característico. Originaria de Asia Central, se ha utilizado durante siglos tanto en la cocina como en la medicina tradicional por sus múltiples propiedades beneficiosas para la salud.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Ajo Blanco</strong> - La variedad más común y de sabor más intenso</li>
+                            <li><strong>Ajo Morado</strong> - Con un sabor más suave y aroma menos intenso</li>
+                            <li><strong>Ajo Negro</strong> - Fermentado, con sabor dulce y textura blanda</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Ajo</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, necesita al menos 6 horas de luz directa</li>
+                            <li><strong>Riego:</strong> Moderado, evitar encharcamientos</li>
+                            <li><strong>Temperatura:</strong> Crece mejor en climas templados</li>
+                            <li><strong>Suelo:</strong> Bien drenado, fértil y con buen contenido de materia orgánica</li>
+                            <li><strong>Época de siembra:</strong> Otoño para cosecha de verano</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Culinarios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Propiedades antibióticas y antivirales</li>
+                                <li>Reduce la presión arterial</li>
+                                <li>Mejora la circulación sanguínea</li>
+                                <li>Fortalece el sistema inmunológico</li>
+                                <li>Ayuda a reducir el colesterol</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Condimento en múltiples platos</li>
+                                <li>Aceites aromatizados</li>
+                                <li>Salsas y aderezos</li>
+                                <li>Conservante natural de alimentos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Puede interferir con medicamentos anticoagulantes</li>
+                            <li>En exceso puede causar malestar estomacal</li>
+                            <li>Evitar antes de cirugías por su efecto anticoagulante</li>
+                            <li>Puede causar alergias en personas sensibles</li>
+                            <li>Consultar con médico durante el embarazo y lactancia</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="ajo.js"></script>
+</body>
+</html>

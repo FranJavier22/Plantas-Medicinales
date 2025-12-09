@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muicle | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('muicle')">
+                    <span class="button-text">Muicle</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Muicle</h1>
+                <p class="subtitle">La planta purificadora de la sangre</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="muicle" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Muicle</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Justicia spicigera</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Muicle, moyotle, mohuite, hierba azul, trompetilla</p>
+                    </div>
+                    <div class="description">
+                        <p>El muicle es un arbusto de la familia de las acantáceas, originario de México y Centroamérica. Conocido por sus características flores naranjas o amarillas en forma de trompeta y sus propiedades medicinales para purificar la sangre. En la medicina tradicional mexicana se ha utilizado durante siglos como depurativo sanguíneo y para tratar diversas afecciones de la piel y problemas circulatorios.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Muicle Común</strong> - (<em>Justicia spicigera</em>) - La variedad medicinal principal</li>
+                            <li><strong>Muicle Morado</strong> - Variedad con flores de color púrpura</li>
+                            <li><strong>Muicle de Monte</strong> - (<em>Jacobinia spicigera</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Muicle</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Moderado, tolera periodos de sequía</li>
+                            <li><strong>Temperatura:</strong> Templada a cálida, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Bien drenado, se adapta a diferentes tipos</li>
+                            <li><strong>Poda:</strong> Regular para mantener forma arbustiva</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Tradicionales</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Depurativo sanguíneo natural</li>
+                                <li>Mejora la circulación y anemia</li>
+                                <li>Tratamiento de problemas de la piel</li>
+                                <li>Alivia síntomas de resfriados y gripe</li>
+                                <li>Propiedades antiinflamatorias</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Tradicionales</h3>
+                            <ul>
+                                <li>Infusiones para purificar la sangre</li>
+                                <li>Baños para enfermedades de la piel</li>
+                                <li>Tintura para problemas circulatorios</li>
+                                <li>Planta ornamental en jardines</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar durante el embarazo</li>
+                            <li>Evitar en personas con presión arterial baja</li>
+                            <li>Puede interactuar con medicamentos anticoagulantes</li>
+                            <li>Consultar con médico antes de uso prolongado</li>
+                            <li>No exceder la dosis recomendada</li>
+                            <li>Suspender uso si aparece irritación o malestar</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="muicle.js"></script>
+</body>
+</html>

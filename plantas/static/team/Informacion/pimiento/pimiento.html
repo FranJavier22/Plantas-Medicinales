@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimiento | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('pimiento')">
+                    <span class="button-text">Pimiento</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Pimiento</h1>
+                <p class="subtitle">El antioxidante y antiinflamatorio natural</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="pimiento" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Pimiento</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Capsicum annuum</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Pimiento, chile dulce, pimentón, morrón, ají dulce</p>
+                    </div>
+                    <div class="description">
+                        <p>El pimiento es una planta herbácea de la familia de las solanáceas, originaria de América Central y del Sur. Conocido por sus frutos de diferentes colores, formas y tamaños, que van desde el verde hasta el rojo, amarillo y naranja cuando maduran. Es una excelente fuente de vitaminas, especialmente vitamina C y antioxidantes como los carotenoides, que le confieren propiedades medicinales antiinflamatorias y fortalecedoras del sistema inmunológico.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Pimiento Morrón</strong> - Grande, carnoso y dulce</li>
+                            <li><strong>Pimiento Italiano</strong> - Alargado y de sabor suave</li>
+                            <li><strong>Pimiento California</strong> - Cuadrado y carnoso</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Pimiento</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol para buena producción</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo pero no encharcado</li>
+                            <li><strong>Temperatura:</strong> Cálida, no tolera heladas</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica, bien drenado</li>
+                            <li><strong>Abono:</strong> Requiere nutrientes para buena fructificación</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Alimenticios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Rico en vitamina C para el sistema inmunológico</li>
+                                <li>Antioxidante que combate el envejecimiento celular</li>
+                                <li>Mejora la salud ocular por su contenido en carotenoides</li>
+                                <li>Antiinflamatorio natural</li>
+                                <li>Favorece la salud cardiovascular</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Alimenticios</h3>
+                            <ul>
+                                <li>Crudo en ensaladas y guarniciones</li>
+                                <li>Asado o a la plancha</li>
+                                <li>Relleno de diversos platos</li>
+                                <li>Conservas y encurtidos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Personas con síndrome de intestino irritable pueden ser sensibles</li>
+                            <li>Puede causar alergias en personas sensibles a las solanáceas</li>
+                            <li>Evitar consumo excesivo en casos de gastritis</li>
+                            <li>Lavar bien para eliminar posibles residuos de pesticidas</li>
+                            <li>Consultar con médico en casos de enfermedades autoinmunes</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="pimiento.js"></script>
+</body>
+</html>

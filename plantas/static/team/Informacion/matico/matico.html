@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matico | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('matico')">
+                    <span class="button-text">Matico</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Matico</h1>
+                <p class="subtitle">El cicatrizante natural de América</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="matico" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Matico</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Piper angustifolium</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Matico, hierba del soldado, cordoncillo, achotlín, pimienta silvestre</p>
+                    </div>
+                    <div class="description">
+                        <p>El matico es un arbusto de la familia de las piperáceas, originario de América del Sur y Central. Conocido por sus grandes hojas lanceoladas con prominentes venas y su aroma especiado característico. Es famoso por sus extraordinarias propiedades cicatrizantes y hemostáticas, siendo utilizado tradicionalmente por pueblos indígenas para detener hemorragias y sanar heridas rápidamente.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Matico Común</strong> - (<em>Piper angustifolium</em>) - La variedad medicinal principal</li>
+                            <li><strong>Matico de Hoja Ancha</strong> - (<em>Piper aduncum</em>)</li>
+                            <li><strong>Matico Falso</strong> - (<em>Buddleja globosa</em>) - Otra planta con propiedades similares</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Matico</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Sombra parcial a pleno sol</li>
+                            <li><strong>Riego:</strong> Regular, mantener suelo húmedo</li>
+                            <li><strong>Temperatura:</strong> Tropical y subtropical, sensible a heladas</li>
+                            <li><strong>Suelo:</strong> Rico en materia orgánica, bien drenado</li>
+                            <li><strong>Propagación:</strong> Por esquejes o semillas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Aplicaciones</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Cicatrizante potente para heridas y úlceras</li>
+                                <li>Hemostático para detener hemorragias</li>
+                                <li>Antiinflamatorio y analgésico</li>
+                                <li>Tratamiento de problemas digestivos</li>
+                                <li>Antimicrobiano y antiséptico natural</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Aplicaciones</h3>
+                            <ul>
+                                <li>Cataplasmas con hojas frescas para heridas</li>
+                                <li>Infusiones para problemas digestivos</li>
+                                <li>Polvo de hojas secas para úlceras</li>
+                                <li>Tinturas y extractos medicinales</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No usar durante el embarazo</li>
+                            <li>Puede causar irritación en piel sensible</li>
+                            <li>Consultar con médico antes de uso interno prolongado</li>
+                            <li>No aplicar en heridas infectadas sin supervisión médica</li>
+                            <li>Personas alérgicas a plantas de la familia Piperaceae</li>
+                            <li>Evitar uso excesivo por vía interna</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="matico.js"></script>
+</body>
+</html>

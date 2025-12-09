@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nopal | Plantas Medicinales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('cacao')">
+                    <span class="button-text">Nopal</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Nopal</h1>
+                <p class="subtitle">El cactus milagroso de América</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="nopal" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Nopal</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Opuntia spp.</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Nopal, tuna, chumbera, palera</p>
+                    </div>
+                    <div class="description">
+                        <p>El nopal es un cactus originario de América, conocido por sus cladodios (palas) carnosos y sus frutos dulces llamados tunas. Es una planta resistente que se ha convertido en símbolo de la cultura mexicana y en un alimento fundamental desde la época prehispánica.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Opuntia ficus-indica</strong> - variedad más cultivada para consumo</li>
+                            <li><strong>Opuntia streptacantha</strong> - usada en medicina tradicional</li>
+                            <li><strong>Opuntia robusta</strong> - de grandes palas azuladas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Nopal</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, necesita mucha iluminación</li>
+                            <li><strong>Riego:</strong> Escaso, tolera sequías (cada 15-20 días en verano)</li>
+                            <li><strong>Temperatura:</strong> Entre 10-40°C, resistente a climas extremos</li>
+                            <li><strong>Suelo:</strong> Arenoso o pedregoso con excelente drenaje</li>
+                            <li><strong>Poda:</strong> Eliminar palas dañadas o enfermas</li>
+                            <li><strong>Fertilización:</strong> Aplicar compost orgánico 1-2 veces al año</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Culinarios y Medicinales</h2>
+                    <div class="uses-content">
+                        <div class="culinary">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Guisos y ensaladas con nopales</li>
+                                <li>Jugos y licuados desintoxicantes</li>
+                                <li>Tunas como fruta fresca o en dulces</li>
+                                <li>Harina de nopal para panes y tortillas</li>
+                            </ul>
+                        </div>
+                        <div class="medicinal">
+                            <h3>Propiedades Medicinales</h3>
+                            <ul>
+                                <li>Regula niveles de glucosa en sangre</li>
+                                <li>Reduce el colesterol y triglicéridos</li>
+                                <li>Alto contenido en fibra soluble</li>
+                                <li>Propiedades antiinflamatorias</li>
+                                <li>Ayuda en el control de peso</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Manejar con cuidado por sus espinas</li>
+                            <li>Consumo excesivo puede causar estreñimiento</li>
+                            <li>Puede interferir con medicamentos para diabetes</li>
+                            <li>Algunas personas pueden presentar flatulencia inicial</li>
+                            <li>Consultar médico antes de uso terapéutico</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="nopal.js"></script>
+</body>
+</html>

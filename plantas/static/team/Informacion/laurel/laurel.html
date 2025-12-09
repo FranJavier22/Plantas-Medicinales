@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laurel | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('laurel')">
+                    <span class="button-text">Laurel</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Laurel</h1>
+                <p class="subtitle">El árbol de la sabiduría y la digestión</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="laurel" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Laurel</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Laurus nobilis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Laurel, lauro, laurel de cocina, laurel noble</p>
+                    </div>
+                    <div class="description">
+                        <p>El laurel es un árbol perenne de la familia de las lauráceas, originario de la región mediterránea. Conocido desde la antigüedad como símbolo de victoria, sabiduría y gloria, sus hojas aromáticas se utilizan ampliamente en la cocina y la medicina tradicional. Las hojas de laurel contienen aceites esenciales que les confieren propiedades digestivas, antiinflamatorias y antisépticas.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Laurel Noble</strong> - (<em>Laurus nobilis</em>) - La variedad comestible y medicinal</li>
+                            <li><strong>Laurel de Indias</strong> - (<em>Ficus microcarpa</em>) - Ornamental, no comestible</li>
+                            <li><strong>Laurel Cerezo</strong> - (<em>Prunus laurocerasus</em>) - Tóxico, no confundir</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cultivo del Laurel</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol a semisombra</li>
+                            <li><strong>Riego:</strong> Moderado, resistente a la sequía una vez establecido</li>
+                            <li><strong>Temperatura:</strong> Mediterráneo, tolera hasta -10°C</li>
+                            <li><strong>Suelo:</strong> Bien drenado, tolera diferentes tipos de suelo</li>
+                            <li><strong>Poda:</strong> Se puede podar para mantener forma de arbusto o árbol</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Culinarios</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Mejora la digestión y reduce gases</li>
+                                <li>Propiedades antiinflamatorias y analgésicas</li>
+                                <li>Expectorante para problemas respiratorios</li>
+                                <li>Estimula el apetito</li>
+                                <li>Antiséptico natural</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Culinarios</h3>
+                            <ul>
+                                <li>Condimento en guisos, sopas y estofados</li>
+                                <li>Adobo para carnes y pescados</li>
+                                <li>Infusiones digestivas</li>
+                                <li>Aceites aromatizados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No confundir con otras plantas llamadas laurel que son tóxicas</li>
+                            <li>Usar con moderación durante el embarazo</li>
+                            <li>Puede causar somnolencia en dosis altas</li>
+                            <li>Personas con alergia a plantas de la familia Lauraceae</li>
+                            <li>Retirar las hojas enteras de los platos antes de servir</li>
+                            <li>Consultar con médico antes de uso medicinal prolongado</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="laurel.js"></script>
+</body>
+</html>

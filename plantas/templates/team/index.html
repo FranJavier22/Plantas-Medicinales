@@ -1,0 +1,409 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Plantas Medicinales</title>
+  <link rel="stylesheet" href="{% static 'team/css/index.css' %}">
+</head>
+<body>
+
+  <header class="main-header">
+
+    <div class="logo">
+      <a href="{% url 'home' %}">
+        <img class="logo" src="{% static 'team/img/hoja_inicio.png' %}" alt="Logo de marca">
+      </a>
+    </div>
+
+    <div class="hamburger-menu">
+        <div class="hamburger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="buscadorHeader">
+      <input type="text" id="searchInput" placeholder="Buscar plantas..." oninput="filtrarPlantas()" />
+    </div>
+    
+  </header>
+
+  <div class="sidebar">
+    <nav class="nav">
+        <ul class="nav-links">
+            <li class="sub-item">
+              <a href="{% static 'team/ubicacion/ubicacion.html' %}">Ubicación</a>
+            </li>
+            <li class="sub-item">
+              <a href="{% url 'plantas_index' %}">Sistema de identificación</a>
+            </li>
+
+        </ul>
+    </nav>
+  </div>
+  
+  <div class="main-container">
+    <section id="medicinales">
+      <h1>Plantas Medicinales</h1>
+      <div class="plants-container">
+
+        <div class="plant-card" data-nombre="Achiote">
+          <a href="{% static 'team/Informacion/achiote/achiote.html' %}">
+            <img src="{% static 'team/img/Achiote.jpg' %}"  alt="Achiote">
+          </a>
+          <div class="plant-name">Achiote</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Ajo">
+          <a href="{% static 'team/Informacion/ajo/ajo.html' %}">
+            <img src="{% static 'team/img/Ajo.jpg' %}"  alt="Ajo">
+          </a>
+          <div class="plant-name">Ajo</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Ajenjo">
+          <a href="{% static 'team/Informacion/ajenjo/ajenjo.html' %}">
+            <img src="{% static 'team/img/Ajenjo.jpg' %}"  alt="Ajenjo">
+          </a>
+          <div class="plant-name">Ajenjo</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Albahaca">
+          <a href="{% static 'team/Informacion/albahaca/albahaca.html' %}">
+            <img src="{% static 'team/img/Albah.jpg' %}"  alt="Albahaca">
+          </a>
+          <div class="plant-name">Albahaca</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Alfalfa">
+          <a href="{% static 'team/Informacion/alfalfa/alfalfa.html' %}">
+            <img src="{% static 'team/img/Alfalfa.jpg' %}"  alt="Alfalfa">
+          </a>
+          <div class="plant-name">Alfalfa</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Aloe Vera">
+          <a href="{% static 'team/Informacion/aloevera/aloevera.html' %}">
+            <img src="{% static 'team/img/aloevera.jpg' %}" alt="Aloe Vera">
+          </a>
+          <div class="plant-name">Aloe Vera</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Arnica">
+          <a href="{% static 'team/Informacion/arnica/arnica.html' %}">
+            <img src="{% static 'team/img/Arnica.jpg' %}"  alt="Arnica">
+          </a>
+          <div class="plant-name">Arnica</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Borraja">
+          <a href="{% static 'team/Informacion/borraja/borraja.html' %}">
+            <img src="{% static 'team/img/Borraja.jpg' %}"  alt="Borraja">
+          </a>
+          <div class="plant-name">Borraja</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Buganbilia">
+          <a href="{% static 'team/Informacion/buganbilia/buganbilia.html' %}">
+            <img src="{% static 'team/img/Buganbilia.jpg' %}" alt="Buganbilia">
+          </a>
+          <div class="plant-name">Buganbilia</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Cacao">
+          <a href="{% static 'team/Informacion/cacao/cacao.html' %}">
+            <img src="{% static 'team/img/Cacao.jpg' %}" alt="Cacao">
+          </a>
+          <div class="plant-name">Cacao</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Calendula">
+          <a href="{% static 'team/Informacion/calendula/calendula.html' %}">
+            <img src="{% static 'team/img/Calendula.jpg' %}"  alt="Calendula">
+          </a>
+          <div class="plant-name">Calendula</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Canela">
+          <a href="{% static 'team/Informacion/canela/canela.html' %}">
+            <img src="{% static 'team/img/canela.jpg' %}" alt="Canela">
+          </a>
+          <div class="plant-name">Canela</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Capulin">
+          <a href="{% static 'team/Informacion/capulin/capulin.html' %}">
+            <img src="{% static 'team/img/Capulin.jpg' %}"  alt="Capulin">
+          </a>
+          <div class="plant-name">Capulin</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Cardo_Santo">
+          <a href="{% static 'team/Informacion/cardo_santo/cardo_santo.html' %}">
+            <img src="{% static 'team/img/Cardo_Santo.jpg' %}"  alt="Cardo_Santo">
+          </a>
+          <div class="plant-name">Cardo_Santo</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Carrizo">
+          <a href="{% static 'team/Informacion/carrizo/carrizo.html' %}">
+            <img src="{% static 'team/img/Carrizo.jpg' %}"  alt="Carrizo">
+          </a>
+          <div class="plant-name">Carrizo</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Cebolla">
+          <a href="{% static 'team/Informacion/cebolla/cebolla.html' %}">
+            <img src="{% static 'team/img/Cebolla.jpg' %}" alt="Cebolla">
+          </a>
+          <div class="plant-name">Cebolla</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Cedron">
+          <a href="{% static 'team/Informacion/cedron/cedron.html' %}">
+            <img src="{% static 'team/img/Cedron.jpg' %}"  alt="Cedron">
+          </a>
+          <div class="plant-name">Cedron</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Chirimoya">
+          <a href="{% static 'team/Informacion/chirimoya/chirimoya.html' %}">
+            <img src="{% static 'team/img/Chirimoya.jpg' %}"  alt="Chirimoya">
+          </a>
+          <div class="plant-name">Chirimoya</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Ciruela">
+          <a href="{% static 'team/Informacion/ciruela/ciruela.html' %}">
+            <img src="{% static 'team/img/Ciruela.jpg' %}"  alt="Ciruela">
+          </a>
+          <div class="plant-name">Ciruela</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Cuasia">
+          <a href="{% static 'team/Informacion/cuasia/cuasia.html' %}">
+            <img src="{% static 'team/img/Cuasia.jpg' %}"  alt="Cuasia">
+          </a>
+          <div class="plant-name">Cuasia</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Epazote">
+          <a href="{% static 'team/Informacion/epazote/epazote.html' %}">
+            <img src="{% static 'team/img/Epazote.jpg' %}" alt="Epazote">
+          </a>
+          <div class="plant-name">Epazote</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Eucalipto">
+          <a href="{% static 'team/Informacion/eucalipto/eucalipto.html' %}">
+            <img src="{% static 'team/img/Eucalipto.jpg' %}" alt="Eucalipto">
+          </a>
+          <div class="plant-name">Eucalipto</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Guajilote">
+          <a href="{% static 'team/Informacion/guajilote/guajilote.html' %}">
+            <img src="{% static 'team/img/Guajilote.jpg' %}" alt="Guajilote">
+          </a>
+          <div class="plant-name">Guajilote</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Guayaba">
+          <a href="{% static 'team/Informacion/guayaba/guayaba.html' %}">
+            <img src="{% static 'team/img/Guayaba.jpg' %}"  alt="Guayaba">
+          </a>
+          <div class="plant-name">Guayaba</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Hierbabuena">
+          <a href="{% static 'team/Informacion/hierbabuena/hierbabuena.html' %}">
+            <img src="{% static 'team/img/Hierbabuena.jpg' %}" alt="Hierbabuena">
+          </a>
+          <div class="plant-name">Hierbabuena</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Higuerilla">
+          <a href="{% static 'team/Informacion/higuerilla/higuerilla.html' %}">
+            <img src="{% static 'team/img/Higuerilla.jpg' %}" alt="Higuerilla">
+          </a>
+          <div class="plant-name">Higuerilla</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Hiedra">
+          <a href="{% static 'team/Informacion/hiedra/hiedra.html' %}">
+            <img src="{% static 'team/img/Hiedra.jpg' %}" alt="Hiedra">
+          </a>
+          <div class="plant-name">Hiedra</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Javilla">
+          <a href="{% static 'team/Informacion/javilla/javilla.html' %}">
+            <img src="{% static 'team/img/Javilla.jpg' %}" alt="Javilla">
+          </a>
+          <div class="plant-name">Javilla</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Jazmin">
+          <a href="{% static 'team/Informacion/jazmin/jazmin.html' %}">
+            <img src="{% static 'team/img/Jazmin.jpg' %}" alt="Jazmin">
+          </a>
+          <div class="plant-name">Jazmin</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Jengibre">
+          <a href="{% static 'team/Informacion/jengibre/jengibre.html' %}">
+            <img src="{% static 'team/img/Jengibre.jpg' %}" alt="Jengibre">
+          </a>
+          <div class="plant-name">Jengibre</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Jicama">
+          <a href="{% static 'team/Informacion/jicama/jicama.html' %}">
+            <img src="{% static 'team/img/Jicama.jpg' %}" alt="Jicama">
+          </a>
+          <div class="plant-name">Jicama</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Laurel">
+          <a href="{% static 'team/Informacion/laurel/laurel.html' %}">
+            <img src="{% static 'team/img/Laurel.jpg' %}" alt="Laurel">
+          </a>
+          <div class="plant-name">Laurel</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Lavanda">
+          <a href="{% static 'team/Informacion/lavanda/lavanda.html' %}">
+            <img src="{% static 'team/img/lavanda.jpg' %}" alt="Lavanda">
+          </a>
+          <div class="plant-name">Lavanda</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Lemongrass">
+          <a href="{% static 'team/Informacion/lemongrass/lemongrass.html' %}">
+            <img src="{% static 'team/img/Lemongrass.jpg' %}" alt="Lemongrass">
+          </a>
+          <div class="plant-name">Lemongrass</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Llanten">
+          <a href="{% static 'team/Informacion/llanten/llanten.html' %}">
+            <img src="{% static 'team/img/Llanten.jpg' %}" alt="Llanten">
+          </a>
+          <div class="plant-name">Llanten</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Manzanilla">
+          <a href="{% static 'team/Informacion/manzanilla/manzanilla.html' %}">
+            <img src="{% static 'team/img/Manzanilla.jpg' %}" alt="Manzanilla">
+          </a>
+          <div class="plant-name">Manzanilla</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Mate">
+          <a href="{% static 'team/Informacion/mate/mate.html' %}">
+            <img src="{% static 'team/img/Mate.jpg' %}" alt="Mate">
+          </a>
+          <div class="plant-name">Mate</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Matico">
+          <a href="{% static 'team/Informacion/matico/matico.html' %}">
+            <img src="{% static 'team/img/Matico.jpg' %}" alt="Matico">
+          </a>
+          <div class="plant-name">Matico</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Mezquite">
+          <a href="{% static 'team/Informacion/mezquite/mezquite.html' %}">
+            <img src="{% static 'team/img/Mezquite.jpg' %}" alt="Mezquite">
+          </a>
+          <div class="plant-name">Mezquite</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Muicle">
+          <a href="{% static 'team/Informacion/muicle/muicle.html' %}">
+            <img src="{% static 'team/img/Muicle.jpg' %}" alt="Muicle">
+          </a>
+          <div class="plant-name">Muicle</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Nopal">
+          <a href="{% static 'team/Informacion/nopal/nopal.html' %}">
+            <img src="{% static 'team/img/Nopal.jpg' %}" alt="Nopal">
+          </a>
+          <div class="plant-name">Nopal</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Oregano">
+          <a href="{% static 'team/Informacion/oregano/oregano.html' %}">
+            <img src="{% static 'team/img/Oregano.jpg' %}" alt="Oregano">
+          </a>
+          <div class="plant-name">Oregano</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Ortiga">
+          <a href="{% static 'team/Informacion/ortiga/ortiga.html' %}">
+            <img src="{% static 'team/img/Ortiga.jpg' %}" alt="Ortiga">
+          </a>
+          <div class="plant-name">Ortiga</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Pasiflora">
+          <a href="{% static 'team/Informacion/pasiflora/pasiflora.html' %}">
+            <img src="{% static 'team/img/Pasiflora.jpg' %}" alt="Pasiflora">
+          </a>
+          <div class="plant-name">Pasiflora</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Pimiento">
+          <a href="{% static 'team/Informacion/pimiento/pimiento.html' %}">
+            <img src="{% static 'team/img/Pimiento.jpg' %}" alt="Pimiento">
+          </a>
+          <div class="plant-name">Pimiento</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Romero">
+          <a href="{% static 'team/Informacion/romero/romero.html' %}">
+            <img src="{% static 'team/img/Romero.jpg' %}" alt="Romero">
+          </a>
+          <div class="plant-name">Romero</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Ruda">
+          <a href="{% static 'team/Informacion/ruda/ruda.html' %}">
+            <img src="{% static 'team/img/Ruda.jpg' %}" alt="Ruda">
+          </a>
+          <div class="plant-name">Ruda</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Tepezcohuite">
+          <a href="{% static 'team/Informacion/tepezcohuite/tepezcohuite.html' %}">
+            <img src="{% static 'team/img/Tepezcohuite.jpg' %}" alt="Tepezcohuite">
+          </a>
+          <div class="plant-name">Tepezcohuite</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Tomillo">
+          <a href="{% static 'team/Informacion/tomillo/tomillo.html' %}">
+            <img src="{% static 'team/img/Tomillo.jpg' %}" alt="Tomillo">
+          </a>
+          <div class="plant-name">Tomillo</div>
+        </div>
+
+        <div class="plant-card" data-nombre="Vinca">
+          <a href="{% static 'team/Informacion/vinca/vinca.html' %}">
+            <img src="{% static 'team/img/Vinca.jpg' %}" alt="Vinca">
+          </a>
+          <div class="plant-name">Vinca</div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <script src="{% static 'team/js/index.js' %}"></script>
+  
+</body>
+</html>

@@ -1,0 +1,136 @@
+{}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buganbilia | Plantas Ornamentales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('buganbilia')">
+                    <span class="button-text">Buganbilia</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Buganbilia</h1>
+                <p class="subtitle">La reina de las enredaderas ornamentales</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="buganbilia" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre la Buganbilia</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Bougainvillea spectabilis</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Buganbilia, buganvilla, bugambilia, Santa Rita</p>
+                    </div>
+                    <div class="description">
+                        <p>La buganbilia es una enredadera ornamental originaria de Brasil, apreciada por sus vistosas brácteas de colores intensos (rosado, morado, naranja o blanco). Aunque popular en jardinería por su espectacular floración, requiere condiciones específicas para desarrollarse correctamente.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Sanderiana</strong> - brácteas grandes de color magenta profundo</li>
+                            <li><strong>Rosenka</strong> - tonalidad rosada suave y crecimiento compacto</li>
+                            <li><strong>Imperial Purple</strong> - brácteas moradas intensas y tallos vigorosos</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados de la Buganbilia</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol mínimo 6 horas diarias</li>
+                            <li><strong>Riego:</strong> Moderado; dejar secar la capa superficial entre riegos</li>
+                            <li><strong>Temperatura:</strong> Temperaturas óptimas entre 15°C y 30°C; sensible a heladas (< 0°C)</li>
+                            <li><strong>Suelo:</strong> Bien drenado, pH ligeramente ácido (5.5–6.5)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Ornamentales y Prácticos</h2>
+                    <div class="uses-content">
+                        <div class="ornamental">
+                            <h3>Usos Ornamentales</h3>
+                            <ul>
+                                <li>Enrejados y pérgolas</li>
+                                <li>Setos y cercos vivos</li>
+                                <li>Macetas colgantes</li>
+                                <li>Jardines verticales</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Otros Usos</h3>
+                            <ul>
+                                <li>Producción de tintes naturales</li>
+                                <li>Control de erosión en taludes</li>
+                                <li>Fuente de sombra ligera</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>Usar guantes al podar para evitar lesiones por espinas</li>
+                            <li>Sap irritante: lavar la piel si se produce contacto</li>
+                            <li>Puede ser tóxica para mascotas si ingieren hojas</li>
+                            <li>Requiere poda regular para controlar su crecimiento</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="buganbilia.js"></script>
+</body>
+</html>

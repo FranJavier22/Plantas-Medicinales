@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eucalipto | Hierbas Aromáticas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/" class="logo-link">
+                    <img src="../../img/hoja_inicio.png" alt="Inicio" class="logo-image">
+                    <span class="logo-text">Hierbas</span>
+                </a>
+            </div>
+            
+            <div class="navbar-menu">
+                <button class="nav-button active" onclick="mostrarSeccion('eucalipto')">
+                    <span class="button-text">Eucalipto</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('cuidados')">
+                    <span class="button-text">Cuidados</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('usos')">
+                    <span class="button-text">Usos</span>
+                </button>
+                <button class="nav-button" onclick="mostrarSeccion('precauciones')">
+                    <span class="button-text">Precauciones</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Eucalipto</h1>
+                <p class="subtitle">El árbol medicinal por excelencia</p>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="eucalipto" class="content-section active">
+                <div class="info-card">
+                    <h2>Sobre el Eucalipto</h2>
+                    <div class="scientific-name">
+                        <p><strong>Nombre científico:</strong> <em>Eucalyptus globulus</em></p>
+                    </div>
+                    <div class="common-names">
+                        <p><strong>Nombres comunes:</strong> Eucalipto, eucalipto azul, eucalipto común, caliptus</p>
+                    </div>
+                    <div class="description">
+                        <p>El eucalipto es un árbol aromático originario de Australia, conocido por sus propiedades medicinales y su característico aroma refrescante. Sus hojas contienen aceites esenciales que lo han convertido en un recurso valioso en la medicina tradicional y moderna.</p>
+                    </div>
+                    <div class="varieties">
+                        <h3>Variedades principales</h3>
+                        <ul>
+                            <li><strong>Eucalipto Azul</strong> - (<em>Eucalyptus globulus</em>)</li>
+                            <li><strong>Eucalipto Rojo</strong> - (<em>Eucalyptus camaldulensis</em>)</li>
+                            <li><strong>Eucalipto Limón</strong> - (<em>Eucalyptus citriodora</em>)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cuidados" class="content-section">
+                <div class="info-card">
+                    <h2>Cuidados del Eucalipto</h2>
+                    <div class="care-tips">
+                        <ul>
+                            <li><strong>Luz:</strong> Pleno sol, necesita mucha luz solar directa</li>
+                            <li><strong>Riego:</strong> Moderado, tolera la sequía una vez establecido</li>
+                            <li><strong>Temperatura:</strong> Resiste hasta -5°C</li>
+                            <li><strong>Suelo:</strong> Bien drenado, tolera suelos pobres</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="usos" class="content-section">
+                <div class="info-card">
+                    <h2>Usos Medicinales y Prácticos</h2>
+                    <div class="uses-content">
+                        <div class="medicinal">
+                            <h3>Usos Medicinales</h3>
+                            <ul>
+                                <li>Descongestión respiratoria</li>
+                                <li>Propiedades antisépticas</li>
+                                <li>Alivio de dolores musculares</li>
+                                <li>Expectorante natural</li>
+                            </ul>
+                        </div>
+                        <div class="practical">
+                            <h3>Usos Prácticos</h3>
+                            <ul>
+                                <li>Aceites esenciales</li>
+                                <li>Aromaterapia</li>
+                                <li>Productos de limpieza</li>
+                                <li>Repelente natural de insectos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="precauciones" class="content-section">
+                <div class="info-card">
+                    <h2>Precauciones</h2>
+                    <div class="warnings">
+                        <ul>
+                            <li>No ingerir aceite de eucalipto puro</li>
+                            <li>Mantener fuera del alcance de niños y mascotas</li>
+                            <li>Puede interactuar con algunos medicamentos</li>
+                            <li>No aplicar directamente sobre la piel sin diluir</li>
+                            <li>Consultar con un profesional de la salud antes de usar medicinalmente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Plantas - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="eucalipto.js"></script>
+</body>
+</html>
